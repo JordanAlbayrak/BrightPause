@@ -4,3 +4,9 @@ src-tauri/target/
 src-tauri/gen/schemas/
 docs/local-shots/
 dist/
+.env
+*.pfx
+*.p12
+*.pem
+*.key
+*.snk
