@@ -1,6 +1,6 @@
 # Privacy policy
 
-BrightPause is a break reminder for Windows. It collects nothing about you and sends nothing anywhere. This policy covers the Microsoft Store version and the version built from this repository.
+BrightPause is a break reminder for Windows. It collects nothing about you and shares nothing with anyone. The Store version makes no network connections at all. This policy covers the Microsoft Store version and the version built from this repository.
 
 ## What stays on your PC
 

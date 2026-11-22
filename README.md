@@ -4,7 +4,7 @@ A light break reminder for Windows. It sits in the tray, and every 20 minutes it
 
 ![A break screen](docs/screenshots/break.png)
 
-> **Status:** early. There are no installers yet: the first release waits for code signing, so Windows will trust it. You can build it yourself (below).
+> **Status:** 1.0.0 is on the [Microsoft Store](https://apps.microsoft.com/detail/9N9B4C21TLDL). Website: [brightsuite.app](https://brightsuite.app/). There is no standalone installer yet: it waits for code signing, so Windows will trust it. You can also build it yourself (below).
 
 ## No network unless you ask
 
