@@ -33,4 +33,4 @@ BrightPause collects no personal information from anyone, including children.
 
 Changes to this policy are made in this file, and its history shows every version. Questions: open an issue at https://github.com/JordanAlbayrak/BrightPause/issues.
 
-Last updated: 19 November 2026.
+Last updated: 22 November 2026.
