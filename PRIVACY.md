@@ -1,36 +1,11 @@
-# Privacy policy
+# Privacy
 
-BrightPause is a break reminder for Windows. It collects nothing about you and shares nothing with anyone. The Store version makes no network connections at all. This policy covers the Microsoft Store version and the version built from this repository.
+BrightPause collects nothing about you and shares nothing with anyone.
 
-## What stays on your PC
+It saves a few files: your settings, your break history, when it last checked for updates, a small log of why breaks started or waited (it can name the full-screen app), and your background picture if you pick one. These files stay on your PC: in `%APPDATA%\io.github.jordanalbayrak.brightpause\`, or under `%LOCALAPPDATA%\Packages\` for the Store version. Delete them whenever you like.
 
-BrightPause stores these files on your PC only:
+To avoid interrupting calls, it asks Windows whether another app is using the microphone or camera. It never listens, watches or records itself, and you can turn this off.
 
-- `settings.json`: your choices (break times, sound, theme, language, shortcuts).
-- `history.jsonl`: one line per break with its time, kind and whether you took, postponed or skipped it. This feeds the "today" and week counts in settings.
-- `events.log`: one line each time a break starts, waits or ends, with the reason (for example a full-screen app, and that app's file name). It helps explain a missed or late break. It stays on your PC, and BrightPause keeps it under about 0.5 MB.
-- Your background picture, if you choose one.
+The Store version makes no network connections. The version you build yourself only contacts GitHub to check for updates, when you press the button or turn on automatic updates (off by default). Clicking a source link opens your browser.
 
-The version from this repository keeps them in `%APPDATA%\io.github.jordanalbayrak.brightpause\`. The Store version keeps them in its own folder under `%LOCALAPPDATA%\Packages\`, and uninstalling it deletes them. You can delete either folder at any time.
-
-## Microphone
-
-With "Wait during calls" on, BrightPause asks Windows whether another app is recording from a microphone, so a break does not start in the middle of a call. It never records, opens or listens to the microphone itself, and it learns nothing about the other app except that it is recording.
-
-## Network
-
-- The Microsoft Store version makes no network connections. The Store delivers its updates.
-- The version from this repository connects to GitHub only to check for updates, when you press "Check for updates" or turn on automatic updates (off by default).
-- A source link on a break screen opens in your default browser when you click it.
-
-There are no accounts, ads, analytics, crash reports or telemetry, and nothing is shared with anyone.
-
-## Children
-
-BrightPause collects no personal information from anyone, including children.
-
-## Changes and contact
-
-Changes to this policy are made in this file, and its history shows every version. Questions: open an issue at https://github.com/JordanAlbayrak/BrightPause/issues.
-
-Last updated: 22 November 2026.
+Questions? [Open an issue](https://github.com/JordanAlbayrak/BrightPause/issues).
