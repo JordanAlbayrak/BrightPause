@@ -28,7 +28,8 @@
     <div class="week" id="week" data-i18n-aria="hero.week"></div>
   </section>
   <div class="row-actions">
-    <button class="btn primary" data-action="break-now" data-i18n="btn.break_now"></button>
+    <button class="btn primary" id="break-short" data-action="break-now"></button>
+    <button class="btn" id="break-long" data-action="break-long"></button>
     <button class="btn" id="resume" data-action="resume" data-i18n="btn.resume" hidden></button>
   </div>
   <div class="row-actions pauses" id="pause">
@@ -137,8 +138,8 @@
       <div class="what"><strong data-i18n="set.shortcuts"></strong><small data-i18n="set.shortcuts_sub"></small></div>
     </div>
     <div class="line">
-      <div class="what"><span data-i18n="short.break_now"></span></div>
-      <div class="hotkey"><button class="btn keys" data-hotkey="break_now"></button><label class="switch"><input type="checkbox" data-hotkey-on="break_now" data-i18n-aria="short.break_now"><span></span></label></div>
+      <div class="what"><span data-i18n="kind.short"></span></div>
+      <div class="hotkey"><button class="btn keys" data-hotkey="break_now"></button><label class="switch"><input type="checkbox" data-hotkey-on="break_now" data-i18n-aria="kind.short"><span></span></label></div>
     </div>
     <div class="line">
       <div class="what"><span data-i18n="short.pause"></span></div>

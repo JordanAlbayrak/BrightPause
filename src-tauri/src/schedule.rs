@@ -70,7 +70,8 @@ impl Timing {
 #[derive(Clone, Debug, PartialEq)]
 pub enum Phase {
     Working { since: f64, due: f64, kind: Kind, heads_up_sent: bool, postponed: u32, idle: bool },
-    Break { kind: Kind, started: f64, ends: f64, postponed: u32 },
+    /// Until `visible`, the page is still loading and `ends` is when the app gives up on it.
+    Break { kind: Kind, started: f64, ends: f64, postponed: u32, visible: bool, manual: bool, paused: Option<Option<f64>> },
     Paused { until: Option<f64> },
 }
 
@@ -81,6 +82,8 @@ pub enum Event {
     Held { kind: Kind, seconds: u32 },
     BreakStarted { kind: Kind, length: f64, can_postpone: bool },
     BreakEnded { kind: Kind, outcome: Outcome },
+    /// The page never appeared: nothing was shown, so nothing is counted.
+    BreakFailed { kind: Kind },
     IdleReset,
     Paused { until: Option<f64> },
     Resumed,
@@ -95,6 +98,7 @@ pub struct Scheduler {
 
 const SLEEP_GAP: f64 = 60.0;
 const BUSY_RETRY: f64 = 60.0;
+const LOAD_LIMIT: f64 = 30.0;
 
 impl Scheduler {
     pub fn new(timing: Timing, now: f64) -> Self {
@@ -132,12 +136,13 @@ impl Scheduler {
         let gap = now - self.last_tick;
         self.last_tick = now;
         if gap > SLEEP_GAP {
-            if let Phase::Break { kind, .. } = self.phase {
-                events.push(Event::BreakEnded { kind, outcome: Outcome::Taken });
+            if let Phase::Break { kind, visible, .. } = self.phase {
+                events.push(if visible { Event::BreakEnded { kind, outcome: Outcome::Taken } } else { Event::BreakFailed { kind } });
             }
             if !matches!(self.phase, Phase::Paused { .. }) {
                 self.minis_since_long = 0;
-                self.start_working(now, 0);
+                let paused = if let Phase::Break { paused, .. } = self.phase { paused } else { None };
+                self.after_break(now, paused);
                 events.push(Event::IdleReset);
                 return events;
             }
@@ -175,7 +180,7 @@ impl Scheduler {
                 }
                 if now >= due {
                     let length = self.timing.length(kind);
-                    self.phase = Phase::Break { kind, started: now, ends: now + length, postponed };
+                    self.phase = Phase::Break { kind, started: now, ends: now + LOAD_LIMIT, postponed, visible: false, manual: false, paused: None };
                     events.push(Event::BreakStarted { kind, length, can_postpone: postponed < self.timing.postpone_limit });
                 } else if !heads_up_sent && due - now <= self.timing.heads_up(kind) {
                     if let Phase::Working { heads_up_sent, .. } = &mut self.phase {
@@ -184,18 +189,19 @@ impl Scheduler {
                     events.push(Event::HeadsUp { kind, seconds: (due - now).ceil() as u32 });
                 }
             }
-            Phase::Break { kind, ends, .. } => {
-                if now >= ends {
+            Phase::Break { ends, visible, .. } => {
+                if now >= ends && visible {
                     events.extend(self.end_break(now, Outcome::Taken));
+                } else if now >= ends {
+                    events.extend(self.fail_break(now));
                 }
-                let _ = kind;
             }
         }
         events
     }
 
     pub fn end_break(&mut self, now: f64, outcome: Outcome) -> Vec<Event> {
-        let Phase::Break { kind, postponed, .. } = self.phase else { return vec![] };
+        let Phase::Break { kind, postponed, paused, .. } = self.phase else { return vec![] };
         match outcome {
             Outcome::Postponed => {
                 if postponed >= self.timing.postpone_limit {
@@ -206,7 +212,7 @@ impl Scheduler {
             }
             Outcome::Taken | Outcome::Skipped => {
                 self.count(kind);
-                self.start_working(now, 0);
+                self.after_break(now, paused);
             }
         }
         vec![Event::BreakEnded { kind, outcome }]
@@ -243,14 +249,43 @@ impl Scheduler {
         vec![Event::BreakEnded { kind, outcome: Outcome::Skipped }]
     }
 
-    pub fn break_now(&mut self, now: f64) -> Vec<Event> {
+    pub fn break_now(&mut self, now: f64, kind: Kind) -> Vec<Event> {
         if matches!(self.phase, Phase::Break { .. }) {
             return vec![];
         }
-        let kind = self.next_kind();
+        let paused = match self.phase { Phase::Paused { until } => Some(until), _ => None };
         let length = self.timing.length(kind);
-        self.phase = Phase::Break { kind, started: now, ends: now + length, postponed: self.timing.postpone_limit };
+        self.phase = Phase::Break { kind, started: now, ends: now + LOAD_LIMIT, postponed: self.timing.postpone_limit, visible: false, manual: true, paused };
         vec![Event::BreakStarted { kind, length, can_postpone: false }]
+    }
+
+    /// A pause the user had set comes back after a break they started themselves.
+    fn after_break(&mut self, now: f64, paused: Option<Option<f64>>) {
+        match paused {
+            Some(until) if until.is_none_or(|u| u > now) => self.phase = Phase::Paused { until },
+            _ => self.start_working(now, 0),
+        }
+    }
+
+    /// The page could not be shown.
+    pub fn fail_break(&mut self, now: f64) -> Vec<Event> {
+        let Phase::Break { kind, visible: false, paused, .. } = self.phase else { return vec![] };
+        self.after_break(now, paused);
+        vec![Event::BreakFailed { kind }]
+    }
+
+    pub fn is_manual(&self) -> bool {
+        matches!(self.phase, Phase::Break { manual: true, .. })
+    }
+
+    /// The page is ready: the full length counts from here. None if this was already called.
+    pub fn break_visible(&mut self, now: f64) -> Option<f64> {
+        let Phase::Break { kind, visible: false, .. } = self.phase else { return None };
+        let end = now + self.timing.length(kind);
+        if let Phase::Break { ends, visible, .. } = &mut self.phase {
+            (*ends, *visible) = (end, true);
+        }
+        Some(end)
     }
 
     pub fn reset(&mut self, now: f64) {
@@ -339,6 +374,7 @@ mod tests {
         while kinds.len() < 6 {
             for e in s.tick(t, 0.0) {
                 if let Event::BreakStarted { kind, .. } = e {
+                    s.break_visible(t);
                     kinds.push(kind);
                 }
             }
@@ -351,9 +387,41 @@ mod tests {
     fn mini_break_lasts_twenty_seconds() {
         let mut s = Scheduler::new(Timing::default(), 0.0);
         run(&mut s, 0.0, 1200.0);
-        assert!(s.tick(1219.0, 0.0).is_empty());
-        assert_eq!(s.tick(1220.0, 0.0), vec![Event::BreakEnded { kind: Kind::Mini, outcome: Outcome::Taken }]);
-        assert_eq!(s.seconds_to_next(1220.0), Some((Kind::Mini, 1200.0)));
+        assert_eq!(s.break_visible(1207.0), Some(1227.0));
+        assert_eq!(s.break_visible(1210.0), None, "the clock starts once");
+        assert!(s.tick(1226.0, 0.0).is_empty());
+        assert_eq!(s.tick(1227.0, 0.0), vec![Event::BreakEnded { kind: Kind::Mini, outcome: Outcome::Taken }]);
+        assert_eq!(s.seconds_to_next(1227.0), Some((Kind::Mini, 1200.0)));
+    }
+
+    #[test]
+    fn a_break_that_never_appears_is_given_up_and_not_counted() {
+        let mut s = Scheduler::new(Timing { long_every_nth: 2, ..Timing::default() }, 0.0);
+        run(&mut s, 0.0, 1200.0);
+        let ev = run(&mut s, 1201.0, 1231.0);
+        assert_eq!(ev, vec![Event::BreakFailed { kind: Kind::Mini }]);
+        assert_eq!(s.next_kind(), Kind::Mini);
+    }
+
+    #[test]
+    fn a_pause_comes_back_after_a_break_the_user_started() {
+        for (until, back) in [(None, true), (Some(500.0), true), (Some(15.0), false)] {
+            let mut s = Scheduler::new(Timing::default(), 0.0);
+            s.pause(1.0, until);
+            s.break_now(10.0, Kind::Mini);
+            assert!(s.is_manual());
+            s.break_visible(11.0);
+            s.tick(31.0, 0.0);
+            assert_eq!(s.phase == Phase::Paused { until }, back, "{until:?}");
+        }
+        for shown in [false, true] {
+            let mut s = Scheduler::new(Timing::default(), 0.0);
+            s.pause(1.0, None);
+            s.break_now(10.0, Kind::Mini);
+            if shown { s.break_visible(11.0); }
+            s.tick(5000.0, 0.0);
+            assert_eq!(s.phase, Phase::Paused { until: None }, "asleep during the break");
+        }
     }
 
     #[test]
@@ -429,10 +497,14 @@ mod tests {
     }
 
     #[test]
-    fn break_now_starts_next_kind_without_postpone() {
+    fn break_now_starts_the_chosen_kind_without_postpone() {
         let mut s = Scheduler::new(Timing::default(), 0.0);
-        assert_eq!(s.break_now(5.0), vec![Event::BreakStarted { kind: Kind::Mini, length: 20.0, can_postpone: false }]);
-        assert!(s.break_now(6.0).is_empty());
+        assert_eq!(s.break_now(5.0, Kind::Mini), vec![Event::BreakStarted { kind: Kind::Mini, length: 20.0, can_postpone: false }]);
+        assert!(s.break_now(6.0, Kind::Long).is_empty());
+        let mut s = Scheduler::new(Timing { long_every_nth: 1, ..Timing::default() }, 0.0);
+        assert_eq!(s.break_now(5.0, Kind::Mini), vec![Event::BreakStarted { kind: Kind::Mini, length: 20.0, can_postpone: false }], "short even when a long one is due");
+        let mut s = Scheduler::new(Timing::default(), 0.0);
+        assert_eq!(s.break_now(5.0, Kind::Long), vec![Event::BreakStarted { kind: Kind::Long, length: 300.0, can_postpone: false }]);
     }
 
     #[test]
