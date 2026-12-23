@@ -1,0 +1,331 @@
+{
+  "language_name": "한국어",
+  "time_format": "%H:%M",
+  "kind.eye": "눈 휴식",
+  "kind.short": "짧은 휴식",
+  "kind.long": "움직이는 휴식",
+  "status.starting": "시작하는 중...",
+  "status.next_mini": "다음: 짧은 휴식, {when}",
+  "status.next_long": "다음: 움직이는 휴식, {when}",
+  "status.soon": "1분 이내",
+  "status.in_min": "{n}분 후",
+  "status.on_mini": "짧은 휴식 중",
+  "status.on_long": "움직이는 휴식 중",
+  "status.paused_until": "{time}까지 일시 중지됨",
+  "status.paused": "일시 중지됨",
+  "notify.title": "{n}초 후 {kind}",
+  "notify.body": "쓰던 문장을 마무리하세요. 곧 휴식 화면이 나타납니다.",
+  "heads.snooze": "{n}분 미루기",
+  "heads.skip": "건너뛰기",
+  "tray.break_now": "지금 휴식하기",
+  "tray.reset": "타이머 다시 시작",
+  "tray.pause_30": "30분 동안 중지",
+  "tray.pause_60": "1시간 동안 중지",
+  "tray.pause_morning": "내일까지 중지",
+  "tray.pause_more": "더 오래 중지",
+  "tray.pause_120": "2시간 동안",
+  "tray.pause_forever": "다시 시작할 때까지",
+  "tray.resume": "휴식 다시 시작",
+  "tray.settings": "설정 및 통계...",
+  "tray.quit": "BrightPause 종료",
+  "err.image": "이 이미지는 사용할 수 없습니다.",
+  "update.unconfigured": "이 빌드에는 업데이트가 설정되어 있지 않습니다.",
+  "update.store": "업데이트는 Microsoft Store에서 제공됩니다.",
+  "update.none_found": "업데이트가 없습니다.",
+  "hero.label": "오늘 휴식 횟수",
+  "hero.week": "최근 7일간 휴식 횟수",
+  "today.skipped": "{n}회 건너뜀",
+  "today.postponed": "{n}회 미룸",
+  "today.streak": "{n}일 연속",
+  "today.nice": "잘하고 있어요.",
+  "today.first": "첫 휴식이 곧 시작됩니다.",
+  "btn.break_now": "지금 휴식하기",
+  "btn.resume": "휴식 다시 시작",
+  "pause.label": "일시 중지",
+  "pause.30": "30분",
+  "pause.60": "1시간",
+  "pause.morning": "내일까지",
+  "card.breaks": "휴식",
+  "set.eye_every": "짧은 휴식 간격",
+  "set.eye_every_sub": "화면에서 눈을 떼세요",
+  "set.eye_lasts": "짧은 휴식 길이",
+  "set.move": "움직이는 휴식",
+  "set.move_sub": "몇 번에 한 번씩 짧은 휴식을 대신합니다",
+  "set.move_2": "2번마다",
+  "set.move_3": "3번마다",
+  "set.move_4": "4번마다",
+  "set.move_lasts": "움직이는 휴식 길이",
+  "cadence.hour": "즉, {every}분마다 {sec}초 동안 짧은 휴식, 약 1시간마다 {len}분 동안 움직이는 휴식입니다.",
+  "cadence.hours": "즉, {every}분마다 {sec}초 동안 짧은 휴식, 약 {n}시간마다 {len}분 동안 움직이는 휴식입니다.",
+  "cadence.minutes": "즉, {every}분마다 {sec}초 동안 짧은 휴식, 약 {n}분마다 {len}분 동안 움직이는 휴식입니다.",
+  "unit.min": "{n}분",
+  "unit.sec": "{n}초",
+  "aria.less": "줄이기",
+  "aria.more": "늘리기",
+  "card.during": "휴식 중",
+  "set.heads_up": "미리 알리기",
+  "set.heads_up_sub": "10~30초 전에 미루기와 건너뛰기가 있는 작은 알림을 표시합니다",
+  "set.postpone": "미루기 허용",
+  "set.postpone_sub": "휴식마다 최대 두 번: 짧은 휴식 2분, 움직이는 휴식 5분",
+  "set.strict": "엄격 모드",
+  "set.strict_sub": "건너뛰거나 미룰 수 없음",
+  "set.all_screens": "모든 화면 가리기",
+  "set.sound": "소리",
+  "sound.chime": "차임",
+  "sound.bell": "종",
+  "sound.soft": "부드럽게",
+  "sound.none": "끄기",
+  "set.volume": "음량",
+  "btn.play": "재생",
+  "card.screen": "휴식 화면",
+  "set.background": "배경",
+  "set.background_sub": "다른 화면도 같은 분위기로 맞춰집니다",
+  "tile.theme": "테마",
+  "tile.your_image": "내 이미지",
+  "tile.add_image": "이미지 추가",
+  "color.pine": "솔잎색",
+  "color.teal": "청록",
+  "color.slate": "슬레이트",
+  "color.indigo": "남색",
+  "color.plum": "자두색",
+  "color.wine": "와인",
+  "color.walnut": "호두색",
+  "color.graphite": "흑연색",
+  "card.day": "하루 일과에 맞추기",
+  "set.away": "자리 비움을 휴식으로 보는 시간",
+  "set.away_sub": "돌아오면 타이머가 처음부터 시작됩니다",
+  "set.start_windows": "Windows와 함께 시작",
+  "set.appearance": "화면 스타일",
+  "theme.system": "시스템",
+  "theme.light": "밝게",
+  "theme.dark": "어둡게",
+  "set.language": "언어",
+  "set.language_sub": "따로 고르지 않으면 Windows 언어를 따릅니다",
+  "lang.system": "Windows와 동일",
+  "set.shortcuts": "단축키",
+  "set.shortcuts_sub": "단축키를 클릭한 다음 새 키를 누르세요",
+  "card.updates": "업데이트",
+  "btn.install": "설치",
+  "update.available": "{v} 버전 사용 가능",
+  "update.notes_default": "새 버전의 BrightPause를 설치할 수 있습니다.",
+  "update.offline": "BrightPause는 요청할 때만 인터넷에 연결합니다.",
+  "btn.check": "업데이트 확인",
+  "set.auto_update": "자동 업데이트",
+  "set.auto_update_sub": "하루에 최대 한 번 확인합니다",
+  "update.checking": "확인하는 중...",
+  "update.installing": "설치하는 중입니다. BrightPause가 다시 시작됩니다.",
+  "update.latest": "최신 버전입니다(확인: {when}).",
+  "update.error": "확인할 수 없습니다: {msg}",
+  "update.last": "마지막 확인: {when}",
+  "card.why": "이렇게 쉬는 이유",
+  "why.intro": "짧은 휴식은 눈을 쉬게 하거나 몸을 풀어 줍니다. 움직이는 휴식은 의자에서 일어나게 해 줍니다. 참고한 자료:",
+  "src.aoa": "American Optometric Association: 20-20-20 규칙",
+  "src.aao": "American Academy of Ophthalmology: 컴퓨터와 눈의 피로",
+  "src.albulescu": "Albulescu et al. 2022, 짧은 휴식과 웰빙(PLOS ONE)",
+  "src.dunstan": "Dunstan et al. 2012, 앉아 있는 시간 끊기(Diabetes Care)",
+  "src.ccohs": "Canadian Centre for Occupational Health and Safety: 앉아서 일하기",
+  "src.stretch": "Canadian Centre for Occupational Health and Safety: 자리에서 하는 스트레칭",
+  "toast.saved": "저장됨",
+  "break.seconds": "{n}초",
+  "break.minutes": "{n}분",
+  "break.source": "출처:",
+  "break.challenge": "작은 도전",
+  "break.postpone": "{n}분 미루기",
+  "break.skip": "이번 휴식 건너뛰기",
+  "break.esc": "Esc를 누르면 건너뜁니다",
+  "break.strict": "엄격 모드가 켜져 있어 휴식이 끝까지 진행됩니다.",
+  "status.in_call": "통화 중: 끝날 때까지 휴식을 미룹니다",
+  "set.calls": "통화 중에는 기다리기",
+  "set.calls_sub": "다른 앱이 마이크를 사용하는 동안에는 휴식하지 않습니다",
+  "welcome.title": "BrightPause에 오신 것을 환영합니다",
+  "welcome.text": "20분마다 눈을 쉬게 하거나 몸을 푸는 20초 휴식이 있고, 약 1시간에 한 번은 몸을 움직이는 더 긴 휴식이 있습니다. 아래에서 원하는 대로 바꾸면 바로 저장됩니다. BrightPause는 알림 영역에 있습니다.",
+  "welcome.ok": "알겠습니다",
+  "short.break_now": "지금 휴식하기",
+  "short.pause": "1시간 중지 또는 다시 시작",
+  "short.skip": "현재 휴식 건너뛰기",
+  "short.press": "키를 누르세요...",
+  "short.taken": "다른 앱에서 이미 {keys} 키를 사용하고 있습니다.",
+  "short.duplicate": "다른 동작에서 이미 {keys} 키를 사용하고 있습니다.",
+  "short.need_modifier": "Ctrl, Alt 또는 Shift를 함께 누르세요.",
+  "key.ctrl": "Ctrl",
+  "key.shift": "Shift",
+  "key.alt": "Alt",
+  "tips": {
+    "far-look": {
+      "title": "먼 곳 보기",
+      "text": "6미터 이상 떨어진 것을 하나 골라 시간이 끝날 때까지 바라보세요."
+    },
+    "window": {
+      "title": "창밖 보기",
+      "text": "밖에 보이는 가장 먼 것을 찾아 계속 바라보세요."
+    },
+    "blink": {
+      "title": "천천히 깜빡이기",
+      "text": "화면을 볼 때는 눈을 훨씬 덜 깜빡여서 눈이 마릅니다. 천천히, 끝까지 열 번 감아 보세요."
+    },
+    "near-far": {
+      "title": "가까이, 그리고 멀리",
+      "text": "엄지손가락을 본 다음 방 건너편의 물건을 보세요. 몇 초마다 번갈아 보세요."
+    },
+    "eyes-closed": {
+      "title": "눈 감기",
+      "text": "천천히 네 번 숨 쉬는 동안 눈을 감고 있으세요."
+    },
+    "glare": {
+      "title": "화면에 빛이 비치나요?",
+      "text": "창문이나 조명이 화면에 비치나요? 휴식이 끝나면 화면을 돌리거나 조명을 옮기세요."
+    },
+    "brightness": {
+      "title": "방 밝기에 맞추기",
+      "text": "방보다 밝은 화면은 눈을 더 힘들게 합니다. 휴식이 끝나면 밝기를 조절하세요."
+    },
+    "arms-length": {
+      "title": "팔 길이만큼",
+      "text": "팔을 앞으로 뻗으면 손끝이 화면에 닿을락 말락 해야 합니다. 아니라면 화면이나 의자를 옮기세요."
+    },
+    "short-breaks": {
+      "title": "짧은 휴식도 효과가 있어요",
+      "text": "몇 분 이하의 휴식도 피로를 덜어 줄 수 있습니다. 이번에는 화면에서 눈을 떼세요."
+    },
+    "posture": {
+      "title": "자세 확인",
+      "text": "등을 기대고 발바닥을 바닥에 붙이세요. 화면 위쪽 끝은 눈높이보다 살짝 아래가 좋습니다."
+    },
+    "shift": {
+      "title": "다르게 앉기",
+      "text": "꼰 다리를 풀고 무게 중심을 옮겨 새로운 자세로 앉으세요."
+    },
+    "stand-up": {
+      "title": "일어서기",
+      "text": "의자에서 일어나 몸을 곧게 펴고, 시간이 끝날 때까지 방 건너편을 바라보세요."
+    },
+    "shoulders": {
+      "title": "어깨 힘 빼기",
+      "text": "어깨를 툭 떨어뜨리고 턱의 힘을 푼 뒤 천천히 숨을 내쉬세요. 한 번 더 하세요."
+    },
+    "shoulder-rolls": {
+      "title": "어깨 돌리기",
+      "text": "방 건너편을 보면서 어깨를 뒤로 천천히 다섯 번 돌리세요."
+    },
+    "blades": {
+      "title": "날개뼈 모으기",
+      "text": "양쪽 날개뼈를 5초 동안 모았다가 푸세요. 세 번 하세요."
+    },
+    "open-chest": {
+      "title": "가슴 펴기",
+      "text": "등 뒤로 깍지를 끼고 어깨를 뒤로 당겨 10초 동안 유지하세요."
+    },
+    "neck": {
+      "title": "어깨 너머 보기",
+      "text": "고개를 천천히 돌려 한쪽 어깨 너머를 보세요. 한 번 숨 쉬고 반대쪽도 하세요."
+    },
+    "head-tilt": {
+      "title": "귀를 어깨 쪽으로",
+      "text": "살짝 당기는 느낌이 들 때까지 고개를 옆으로 기울이세요. 두 번 숨 쉬고 반대쪽도 하세요."
+    },
+    "reach-up": {
+      "title": "천장으로 손 뻗기",
+      "text": "두 팔을 위로 뻗어 10초 동안 유지한 뒤 툭 떨어뜨리세요."
+    },
+    "seated-side": {
+      "title": "옆구리 늘이기",
+      "text": "한 팔을 머리 위로 넘겨 반대쪽으로 몸을 기울이세요. 몇 초 유지하고 반대쪽도 하세요."
+    },
+    "seated-twist": {
+      "title": "부드럽게 비틀기",
+      "text": "허리를 펴고 등받이에 손을 얹은 채 옆으로 도세요. 두 번 숨 쉬고 반대쪽도 하세요."
+    },
+    "hands": {
+      "title": "손 펴기",
+      "text": "손가락을 활짝 벌려 잠시 멈췄다가 가볍게 주먹을 쥐세요. 다섯 번 하세요."
+    },
+    "wrist-bend": {
+      "title": "손목 늘이기",
+      "text": "한 팔을 뻗고 다른 손으로 손목을 아래로 5초 동안 살살 굽히세요. 반대쪽도 하세요."
+    },
+    "ankles": {
+      "title": "발목 돌리기",
+      "text": "한 발을 들고 발목을 다섯 번 돌린 다음 반대쪽도 하세요."
+    },
+    "toe-rise": {
+      "title": "까치발 들기",
+      "text": "일어나 책상을 잡고, 시간이 끝날 때까지 발뒤꿈치를 천천히 올렸다 내리세요."
+    },
+    "breaths": {
+      "title": "천천히 세 번 숨쉬기",
+      "text": "화면에서 눈을 떼세요. 편안히 들이쉬고 조금 더 길게 내쉬세요. 세 번 하세요."
+    },
+    "sip": {
+      "title": "물 마시기",
+      "text": "몇 모금 마시세요. 잔이 비었다면 다음 움직이는 휴식 때 들고 가세요."
+    },
+    "walk": {
+      "title": "잠깐 걷기",
+      "text": "실내든 밖이든 시간이 끝날 때까지 걸으세요. 한 시간에 5분쯤 일어나 움직이는 것은 좋은 습관입니다."
+    },
+    "break-up-sitting": {
+      "title": "식사 후 걷기",
+      "text": "소규모 연구에서 20분마다 2분씩 가볍게 걸었더니 식후 혈당이 더 낮게 유지되었습니다."
+    },
+    "no-phone": {
+      "title": "휴대폰은 두고",
+      "text": "휴대폰 없이 조금 걸어 보세요. 다른 화면을 보는 것은 눈에 휴식이 되지 않습니다."
+    },
+    "outside": {
+      "title": "바람 쐬기",
+      "text": "몇 분 동안 밖에 나가세요. 어렵다면 창문을 열고 먼 곳을 바라보세요."
+    },
+    "water": {
+      "title": "멀리 돌아 물 떠 오기",
+      "text": "잔에 물을 채우고 가장 먼 길로 돌아오세요."
+    },
+    "stairs": {
+      "title": "계단 오르기",
+      "text": "한두 층을 편안한 속도로 오르내리세요. 계단이 없나요? 가장 먼 방까지 걸어갔다 오세요."
+    },
+    "march": {
+      "title": "제자리 걷기",
+      "text": "팔을 흔들며 1분 동안 제자리에서 걸으세요. 잠깐 쉬고 시간이 끝날 때까지 이어 가세요."
+    },
+    "squats": {
+      "title": "스쿼트와 발뒤꿈치 들기",
+      "text": "천천히 스쿼트 열 번, 이어서 발뒤꿈치 들기 열 번을 하세요. 책상을 잡아도 됩니다. 쉬었다가 반복하세요."
+    },
+    "wall-push": {
+      "title": "벽 팔굽혀펴기",
+      "text": "가슴 높이로 벽에 손을 짚고 천천히 팔굽혀펴기를 열 번 하세요. 쉬었다가 반복하세요."
+    },
+    "reach": {
+      "title": "온몸 늘이기",
+      "text": "일어나 위로 쭉 뻗고, 양옆으로 기울인 다음 가슴을 펴세요. 각각 10~20초 동안 유지하세요."
+    },
+    "calf-stretch": {
+      "title": "종아리 늘이기",
+      "text": "벽에 손을 짚고 한 발을 뒤로 빼 뒤꿈치를 바닥에 붙이세요. 20초 기대고 발을 바꾼 뒤 조금 걸으세요."
+    },
+    "hips": {
+      "title": "골반 풀기",
+      "text": "한 발을 크게 내딛고 앞쪽 무릎을 굽히세요. 20초 유지하고 발을 바꾼 뒤 조금 걸으세요."
+    },
+    "arm-swings": {
+      "title": "몸 풀기",
+      "text": "서서 1분 동안 팔을 흔든 다음 몸을 좌우로 천천히 돌리세요. 마지막에 조금 걸으세요."
+    },
+    "song": {
+      "title": "노래 한 곡",
+      "text": "좋아하는 노래를 틀고 끝날 때까지 마음대로 움직이세요."
+    },
+    "tidy": {
+      "title": "작은 집안일 하나",
+      "text": "그릇 몇 개를 씻거나 화분에 물을 주거나 책상을 치우세요. 서서 하는 일이면 무엇이든 좋습니다."
+    },
+    "talk": {
+      "title": "누군가와 이야기하기",
+      "text": "가까이 있는 사람을 만나러 가거나, 친구에게 전화해 걸으면서 이야기하세요."
+    },
+    "four-six": {
+      "title": "넷에 들이쉬고 여섯에 내쉬기",
+      "text": "책상에서 떨어지세요. 넷을 세며 들이쉬고 여섯을 세며 내쉬기를 2~3분 동안 하세요."
+    }
+  }
+}

@@ -1,0 +1,331 @@
+{
+  "language_name": "Polski",
+  "time_format": "%H:%M",
+  "kind.eye": "Przerwa dla oczu",
+  "kind.short": "Krótka przerwa",
+  "kind.long": "Przerwa na ruch",
+  "status.starting": "Uruchamianie...",
+  "status.next_mini": "Następna: krótka przerwa {when}",
+  "status.next_long": "Następna: przerwa na ruch {when}",
+  "status.soon": "za mniej niż minutę",
+  "status.in_min": "za {n} min",
+  "status.on_mini": "Trwa krótka przerwa",
+  "status.on_long": "Trwa przerwa na ruch",
+  "status.paused_until": "Wstrzymano do {time}",
+  "status.paused": "Wstrzymano",
+  "notify.title": "{kind} za {n} s",
+  "notify.body": "Dokończ zdanie; potem BrightPause zasłoni ekran.",
+  "heads.snooze": "Odłóż o {n} min",
+  "heads.skip": "Pomiń",
+  "tray.break_now": "Zrób przerwę teraz",
+  "tray.reset": "Uruchom licznik od nowa",
+  "tray.pause_30": "Wstrzymaj na 30 minut",
+  "tray.pause_60": "Wstrzymaj na godzinę",
+  "tray.pause_morning": "Wstrzymaj do jutra",
+  "tray.pause_more": "Wstrzymaj na dłużej",
+  "tray.pause_120": "Na 2 godziny",
+  "tray.pause_forever": "Do odwołania",
+  "tray.resume": "Wznów przerwy",
+  "tray.settings": "Ustawienia i statystyki...",
+  "tray.quit": "Zamknij BrightPause",
+  "err.image": "Nie udało się użyć tego obrazu.",
+  "update.unconfigured": "Aktualizacje nie są skonfigurowane w tej wersji.",
+  "update.store": "Aktualizacje są dostarczane przez Microsoft Store.",
+  "update.none_found": "Nie znaleziono aktualizacji.",
+  "hero.label": "Przerwy zrobione dzisiaj",
+  "hero.week": "Przerwy z ostatnich 7 dni",
+  "today.skipped": "Pominięte: {n}",
+  "today.postponed": "Odłożone: {n}",
+  "today.streak": "Dni z rzędu: {n}",
+  "today.nice": "Dobra robota.",
+  "today.first": "Pierwsza przerwa już wkrótce.",
+  "btn.break_now": "Zrób przerwę teraz",
+  "btn.resume": "Wznów przerwy",
+  "pause.label": "Wstrzymaj",
+  "pause.30": "30 min",
+  "pause.60": "1 godz.",
+  "pause.morning": "Do jutra",
+  "card.breaks": "Przerwy",
+  "set.eye_every": "Krótka przerwa co",
+  "set.eye_every_sub": "Oderwij wzrok od ekranu",
+  "set.eye_lasts": "Długość krótkiej przerwy",
+  "set.move": "Przerwa na ruch",
+  "set.move_sub": "Co jakiś czas zastępuje krótką przerwę",
+  "set.move_2": "Co 2.",
+  "set.move_3": "Co 3.",
+  "set.move_4": "Co 4.",
+  "set.move_lasts": "Długość przerwy na ruch",
+  "cadence.hour": "Czyli: krótka przerwa ({sec} s) co {every} min i przerwa na ruch ({len} min) mniej więcej co godzinę.",
+  "cadence.hours": "Czyli: krótka przerwa ({sec} s) co {every} min i przerwa na ruch ({len} min) mniej więcej co {n} godz.",
+  "cadence.minutes": "Czyli: krótka przerwa ({sec} s) co {every} min i przerwa na ruch ({len} min) mniej więcej co {n} min.",
+  "unit.min": "{n} min",
+  "unit.sec": "{n} s",
+  "aria.less": "Zmniejsz",
+  "aria.more": "Zwiększ",
+  "card.during": "Podczas przerwy",
+  "set.heads_up": "Uprzedź mnie",
+  "set.heads_up_sub": "Małe powiadomienie 10 do 30 sekund wcześniej, z opcjami Odłóż i Pomiń",
+  "set.postpone": "Zezwalaj na odkładanie",
+  "set.postpone_sub": "Do dwóch razy na przerwę: 2 min (krótka), 5 min (ruch)",
+  "set.strict": "Tryb ścisły",
+  "set.strict_sub": "Bez pomijania i odkładania",
+  "set.all_screens": "Zasłaniaj wszystkie ekrany",
+  "set.sound": "Dźwięk",
+  "sound.chime": "Kuranty",
+  "sound.bell": "Dzwonek",
+  "sound.soft": "Łagodny",
+  "sound.none": "Brak",
+  "set.volume": "Głośność",
+  "btn.play": "Odtwórz",
+  "card.screen": "Ekran przerwy",
+  "set.background": "Tło",
+  "set.background_sub": "Pozostałe ekrany się dopasują",
+  "tile.theme": "Motyw",
+  "tile.your_image": "Twój obraz",
+  "tile.add_image": "Dodaj obraz",
+  "color.pine": "Sosna",
+  "color.teal": "Morski",
+  "color.slate": "Łupek",
+  "color.indigo": "Indygo",
+  "color.plum": "Śliwka",
+  "color.wine": "Wino",
+  "color.walnut": "Orzech",
+  "color.graphite": "Grafit",
+  "card.day": "W ciągu dnia",
+  "set.away": "Nieobecność liczy się jako przerwa po",
+  "set.away_sub": "Po powrocie licznik rusza od nowa",
+  "set.start_windows": "Uruchamiaj z systemem Windows",
+  "set.appearance": "Wygląd",
+  "theme.system": "Systemowy",
+  "theme.light": "Jasny",
+  "theme.dark": "Ciemny",
+  "set.language": "Język",
+  "set.language_sub": "Taki jak w Windows, chyba że wybierzesz inny",
+  "lang.system": "Taki jak w Windows",
+  "set.shortcuts": "Skróty klawiszowe",
+  "set.shortcuts_sub": "Kliknij skrót, a potem naciśnij nowe klawisze",
+  "card.updates": "Aktualizacje",
+  "btn.install": "Zainstaluj",
+  "update.available": "Dostępna wersja {v}",
+  "update.notes_default": "Nowsza wersja BrightPause jest gotowa do instalacji.",
+  "update.offline": "BrightPause łączy się z internetem tylko na Twoją prośbę.",
+  "btn.check": "Sprawdź aktualizacje",
+  "set.auto_update": "Automatyczne aktualizacje",
+  "set.auto_update_sub": "Sprawdza najwyżej raz dziennie",
+  "update.checking": "Sprawdzanie...",
+  "update.installing": "Instalowanie. BrightPause uruchomi się ponownie.",
+  "update.latest": "Masz najnowszą wersję (sprawdzono: {when}).",
+  "update.error": "Nie udało się sprawdzić: {msg}",
+  "update.last": "Ostatnie sprawdzenie: {when}.",
+  "card.why": "Dlaczego takie przerwy",
+  "why.intro": "Krótkie przerwy dają odpocząć oczom lub rozluźniają ciało. Przerwy na ruch odrywają Cię od krzesła. Źródła porad:",
+  "src.aoa": "American Optometric Association: zasada 20-20-20",
+  "src.aao": "American Academy of Ophthalmology: komputery i zmęczenie oczu",
+  "src.albulescu": "Albulescu et al. 2022, mikroprzerwy i samopoczucie (PLOS ONE)",
+  "src.dunstan": "Dunstan et al. 2012, przerywanie siedzenia (Diabetes Care)",
+  "src.ccohs": "Canadian Centre for Occupational Health and Safety: praca na siedząco",
+  "src.stretch": "Canadian Centre for Occupational Health and Safety: rozciąganie przy biurku",
+  "toast.saved": "Zapisano",
+  "break.seconds": "{n} s",
+  "break.minutes": "{n} min",
+  "break.source": "Źródło:",
+  "break.challenge": "Małe wyzwanie",
+  "break.postpone": "Odłóż o {n} min",
+  "break.skip": "Pomiń tę przerwę",
+  "break.esc": "Esc pomija przerwę",
+  "break.strict": "Tryb ścisły jest włączony: ta przerwa trwa do końca.",
+  "status.in_call": "Trwa rozmowa: przerwa poczeka, aż się skończy",
+  "set.calls": "Czekaj podczas rozmów",
+  "set.calls_sub": "Bez przerw, gdy inna aplikacja używa mikrofonu",
+  "welcome.title": "Witamy w BrightPause",
+  "welcome.text": "Co 20 minut masz 20 sekund przerwy, by dać odpocząć oczom lub rozluźnić ciało, a mniej więcej raz na godzinę dłuższą przerwę na ruch. Poniżej możesz wszystko zmienić, a zmiany zapisują się od razu. BrightPause działa w zasobniku systemowym.",
+  "welcome.ok": "Rozumiem",
+  "short.break_now": "Zrób przerwę teraz",
+  "short.pause": "Wstrzymaj na godzinę lub wznów",
+  "short.skip": "Pomiń bieżącą przerwę",
+  "short.press": "Naciśnij klawisze...",
+  "short.taken": "Inna aplikacja używa już {keys}.",
+  "short.duplicate": "Inna czynność używa już {keys}.",
+  "short.need_modifier": "Przytrzymaj Ctrl, Alt lub Shift razem z klawiszem.",
+  "key.ctrl": "Ctrl",
+  "key.shift": "Shift",
+  "key.alt": "Alt",
+  "tips": {
+    "far-look": {
+      "title": "Spójrz w dal",
+      "text": "Wybierz coś w odległości co najmniej 6 metrów i patrz na to, aż skończy się czas."
+    },
+    "window": {
+      "title": "Za oknem",
+      "text": "Znajdź najdalszą rzecz, jaką widać na zewnątrz, i zatrzymaj na niej wzrok."
+    },
+    "blink": {
+      "title": "Mrugaj powoli",
+      "text": "Przed ekranem mrugamy znacznie rzadziej i oczy wysychają. Zamknij je do końca, powoli, dziesięć razy."
+    },
+    "near-far": {
+      "title": "Blisko, potem daleko",
+      "text": "Popatrz na swój kciuk, a potem na coś po drugiej stronie pokoju. Zmieniaj co kilka sekund."
+    },
+    "eyes-closed": {
+      "title": "Zamknij oczy",
+      "text": "Nie otwieraj ich przez cztery powolne oddechy."
+    },
+    "glare": {
+      "title": "Czy coś się odbija?",
+      "text": "Okno albo lampa odbija się w ekranie? Po przerwie obróć ekran lub przestaw światło."
+    },
+    "brightness": {
+      "title": "Jasność jak w pokoju",
+      "text": "Ekran jaśniejszy niż otoczenie męczy oczy. Dostosuj go po przerwie."
+    },
+    "arms-length": {
+      "title": "Na wyciągnięcie ręki",
+      "text": "Wyciągnij rękę: palce powinny prawie dotykać ekranu. Jeśli nie, przesuń ekran albo krzesło."
+    },
+    "short-breaks": {
+      "title": "Krótkie przerwy też się liczą",
+      "text": "Nawet kilka minut lub mniej może zmniejszyć zmęczenie. Tym razem oderwij wzrok od ekranu."
+    },
+    "posture": {
+      "title": "Sprawdź postawę",
+      "text": "Oprzyj plecy i postaw stopy płasko. Górna krawędź ekranu powinna być tuż poniżej linii oczu."
+    },
+    "shift": {
+      "title": "Usiądź inaczej",
+      "text": "Rozprostuj skrzyżowane nogi, przenieś ciężar ciała i znajdź nową pozycję."
+    },
+    "stand-up": {
+      "title": "Wstań",
+      "text": "Wstań z krzesła, wyprostuj się i patrz na drugi koniec pokoju, aż skończy się czas."
+    },
+    "shoulders": {
+      "title": "Opuść ramiona",
+      "text": "Opuść ramiona, rozluźnij szczękę i powoli wypuść powietrze. Potem jeszcze raz."
+    },
+    "shoulder-rolls": {
+      "title": "Krążenia ramion",
+      "text": "Zrób ramionami pięć powolnych krążeń do tyłu, patrząc na drugi koniec pokoju."
+    },
+    "blades": {
+      "title": "Łopatki",
+      "text": "Ściągnij łopatki na pięć sekund, a potem puść. Trzy razy."
+    },
+    "open-chest": {
+      "title": "Otwórz klatkę piersiową",
+      "text": "Spleć dłonie za plecami, odciągnij ramiona do tyłu i wytrzymaj dziesięć sekund."
+    },
+    "neck": {
+      "title": "Spójrz przez ramię",
+      "text": "Powoli obróć głowę i spójrz przez jedno ramię. Wytrzymaj jeden oddech i zmień stronę."
+    },
+    "head-tilt": {
+      "title": "Ucho do ramienia",
+      "text": "Przechyl głowę na bok, aż poczujesz lekkie rozciąganie. Wytrzymaj dwa oddechy i zmień stronę."
+    },
+    "reach-up": {
+      "title": "Sięgnij do sufitu",
+      "text": "Wyciągnij obie ręce w górę, wytrzymaj dziesięć sekund i pozwól im opaść."
+    },
+    "seated-side": {
+      "title": "Rozciąganie boku",
+      "text": "Przenieś rękę nad głową i pochyl się w drugą stronę. Wytrzymaj kilka sekund i zmień stronę."
+    },
+    "seated-twist": {
+      "title": "Łagodny skręt",
+      "text": "Usiądź prosto i obróć się w bok, z dłonią na oparciu. Wytrzymaj dwa oddechy i zmień stronę."
+    },
+    "hands": {
+      "title": "Otwórz dłonie",
+      "text": "Rozłóż szeroko palce, przytrzymaj chwilę i zaciśnij luźno pięść. Pięć razy."
+    },
+    "wrist-bend": {
+      "title": "Rozciąganie nadgarstka",
+      "text": "Wyciągnij rękę, a drugą delikatnie zegnij jej nadgarstek w dół na pięć sekund. Zmień rękę."
+    },
+    "ankles": {
+      "title": "Krążenia stóp",
+      "text": "Unieś stopę i zrób nią pięć kółek, a potem zmień nogę."
+    },
+    "toe-rise": {
+      "title": "Na palcach",
+      "text": "Wstań, przytrzymaj się biurka i powoli wspinaj się na palce i opadaj, aż skończy się czas."
+    },
+    "breaths": {
+      "title": "Trzy powolne oddechy",
+      "text": "Oderwij wzrok od ekranu. Weź spokojny wdech, a potem trochę dłuższy wydech. Trzy razy."
+    },
+    "sip": {
+      "title": "Napij się wody",
+      "text": "Weź kilka łyków. Jeśli szklanka jest pusta, zabierz ją na najbliższą przerwę na ruch."
+    },
+    "walk": {
+      "title": "Krótki spacer",
+      "text": "Spaceruj, aż skończy się czas, w domu lub na dworze. Pięć minut na nogach mniej więcej co godzinę to dobry nawyk."
+    },
+    "break-up-sitting": {
+      "title": "Spacer po jedzeniu",
+      "text": "W małym badaniu dwie minuty lekkiego spaceru co 20 minut obniżały poziom cukru we krwi po posiłku."
+    },
+    "no-phone": {
+      "title": "Zostaw telefon",
+      "text": "Pochodź trochę bez telefonu. Kolejny ekran to żaden odpoczynek dla oczu."
+    },
+    "outside": {
+      "title": "Zaczerpnij powietrza",
+      "text": "Wyjdź na kilka minut na zewnątrz. Jeśli się nie da, otwórz okno i popatrz w dal."
+    },
+    "water": {
+      "title": "Po wodę dłuższą drogą",
+      "text": "Napełnij szklankę i wróć najdłuższą trasą."
+    },
+    "stairs": {
+      "title": "Idź schodami",
+      "text": "Spokojnie wejdź i zejdź piętro lub dwa. Nie ma schodów? Idź do najdalszego pokoju i wróć."
+    },
+    "march": {
+      "title": "Marsz w miejscu",
+      "text": "Maszeruj przez minutę, machając rękami. Odpocznij chwilę i maszeruj dalej, aż skończy się czas."
+    },
+    "squats": {
+      "title": "Przysiady i łydki",
+      "text": "Zrób dziesięć powolnych przysiadów i dziesięć wspięć na palce, w razie potrzeby z podparciem. Odpocznij i powtórz."
+    },
+    "wall-push": {
+      "title": "Pompki przy ścianie",
+      "text": "Oprzyj dłonie o ścianę na wysokości klatki piersiowej i zrób dziesięć powolnych pompek. Odpocznij i powtórz."
+    },
+    "reach": {
+      "title": "Rozciągnij całe ciało",
+      "text": "Wstań, sięgnij w górę, pochyl się w obie strony, a potem otwórz klatkę piersiową. Każdą pozycję trzymaj 10 do 20 s."
+    },
+    "calf-stretch": {
+      "title": "Rozciąganie łydek",
+      "text": "Dłonie na ścianie, jedna noga z tyłu, pięta na podłodze. Pochyl się na 20 sekund, zmień nogę i pochodź trochę."
+    },
+    "hips": {
+      "title": "Rozluźnij biodra",
+      "text": "Zrób duży krok do przodu i ugnij przednie kolano. Wytrzymaj 20 sekund, zmień nogę i pochodź trochę."
+    },
+    "arm-swings": {
+      "title": "Rozruszaj się",
+      "text": "Na stojąco machaj rękami przez minutę, potem łagodnie obracaj się na boki. Na koniec przejdź się kawałek."
+    },
+    "song": {
+      "title": "Jedna piosenka",
+      "text": "Włącz piosenkę, którą lubisz, i ruszaj się, jak chcesz, aż się skończy."
+    },
+    "tidy": {
+      "title": "Drobny obowiązek",
+      "text": "Umyj kilka talerzy, podlej kwiatek albo uprzątnij biurko. Liczy się wszystko, co robisz na stojąco."
+    },
+    "talk": {
+      "title": "Porozmawiaj z kimś",
+      "text": "Zajrzyj do kogoś w pobliżu albo zadzwoń do znajomych i spaceruj podczas rozmowy."
+    },
+    "four-six": {
+      "title": "Wdech 4, wydech 6",
+      "text": "Odejdź od biurka. Rób wdech, licząc do czterech, i wydech, licząc do sześciu, przez dwie lub trzy minuty."
+    }
+  }
+}

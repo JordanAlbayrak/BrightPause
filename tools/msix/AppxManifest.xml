@@ -21,6 +21,14 @@
     <Resource Language="fr-fr" />
     <Resource Language="es-es" />
     <Resource Language="de-de" />
+    <Resource Language="pt-br" />
+    <Resource Language="it-it" />
+    <Resource Language="nl-nl" />
+    <Resource Language="pl-pl" />
+    <Resource Language="tr-tr" />
+    <Resource Language="ja-jp" />
+    <Resource Language="ko-kr" />
+    <Resource Language="zh-hans" />
   </Resources>
   <Applications>
     <Application Id="BrightPause" Executable="brightpause.exe" EntryPoint="Windows.FullTrustApplication">

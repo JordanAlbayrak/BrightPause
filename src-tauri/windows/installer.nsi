@@ -597,6 +597,13 @@ LangString AutostartText ${LANG_ENGLISH} "Start ${PRODUCTNAME} when Windows star
 LangString AutostartText ${LANG_FRENCH} "Lancer ${PRODUCTNAME} au démarrage de Windows"
 LangString AutostartText ${LANG_SPANISH} "Iniciar ${PRODUCTNAME} al arrancar Windows"
 LangString AutostartText ${LANG_GERMAN} "${PRODUCTNAME} beim Windows-Start öffnen"
+LangString AutostartText ${LANG_PORTUGUESEBR} "Iniciar o ${PRODUCTNAME} com o Windows"
+LangString AutostartText ${LANG_ITALIAN} "Avvia ${PRODUCTNAME} all'avvio di Windows"
+LangString AutostartText ${LANG_DUTCH} "${PRODUCTNAME} starten met Windows"
+LangString AutostartText ${LANG_TURKISH} "${PRODUCTNAME} Windows ile başlasın"
+LangString AutostartText ${LANG_JAPANESE} "Windows の起動時に ${PRODUCTNAME} を起動する"
+LangString AutostartText ${LANG_KOREAN} "Windows 시작 시 ${PRODUCTNAME} 실행"
+LangString AutostartText ${LANG_SIMPCHINESE} "Windows 启动时运行 ${PRODUCTNAME}"
 
 Function .onInit
   ${GetOptions} $CMDLINE "/P" $PassiveMode

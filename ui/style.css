@@ -53,6 +53,7 @@ body {
 }
 a { color: var(--accent); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 h1, h2, p { margin: 0; }
+:lang(ko) { word-break: keep-all; }
 :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
 
 .btn {

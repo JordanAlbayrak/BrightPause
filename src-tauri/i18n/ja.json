@@ -1,0 +1,331 @@
+{
+  "language_name": "日本語",
+  "time_format": "%H:%M",
+  "kind.eye": "目の休憩",
+  "kind.short": "短い休憩",
+  "kind.long": "体を動かす休憩",
+  "status.starting": "起動中...",
+  "status.next_mini": "次は短い休憩（{when}）",
+  "status.next_long": "次は体を動かす休憩（{when}）",
+  "status.soon": "1分以内",
+  "status.in_min": "{n}分後",
+  "status.on_mini": "短い休憩中",
+  "status.on_long": "体を動かす休憩中",
+  "status.paused_until": "{time}まで一時停止中",
+  "status.paused": "一時停止中",
+  "notify.title": "{n}秒後に{kind}",
+  "notify.body": "切りのよいところまでどうぞ。このあと休憩画面になります。",
+  "heads.snooze": "{n}分延期",
+  "heads.skip": "スキップ",
+  "tray.break_now": "今すぐ休憩",
+  "tray.reset": "タイマーをリセット",
+  "tray.pause_30": "30分間停止",
+  "tray.pause_60": "1時間停止",
+  "tray.pause_morning": "明日まで停止",
+  "tray.pause_more": "もっと長く停止",
+  "tray.pause_120": "2時間",
+  "tray.pause_forever": "再開するまで",
+  "tray.resume": "休憩を再開",
+  "tray.settings": "設定と統計...",
+  "tray.quit": "BrightPauseを終了",
+  "err.image": "この画像は使用できませんでした。",
+  "update.unconfigured": "このビルドでは更新が設定されていません。",
+  "update.store": "更新はMicrosoft Storeから届きます。",
+  "update.none_found": "更新はありませんでした。",
+  "hero.label": "今日の休憩回数",
+  "hero.week": "過去7日間の休憩回数",
+  "today.skipped": "スキップ {n}回",
+  "today.postponed": "延期 {n}回",
+  "today.streak": "{n}日連続",
+  "today.nice": "いい調子です。",
+  "today.first": "最初の休憩はもうすぐです。",
+  "btn.break_now": "今すぐ休憩",
+  "btn.resume": "休憩を再開",
+  "pause.label": "一時停止",
+  "pause.30": "30分",
+  "pause.60": "1時間",
+  "pause.morning": "明日まで",
+  "card.breaks": "休憩",
+  "set.eye_every": "短い休憩の間隔",
+  "set.eye_every_sub": "画面から目を離します",
+  "set.eye_lasts": "短い休憩の長さ",
+  "set.move": "体を動かす休憩",
+  "set.move_sub": "数回に1回、短い休憩の代わりに入ります",
+  "set.move_2": "2回に1回",
+  "set.move_3": "3回に1回",
+  "set.move_4": "4回に1回",
+  "set.move_lasts": "体を動かす休憩の長さ",
+  "cadence.hour": "つまり、{every}分ごとに{sec}秒の短い休憩、約1時間ごとに{len}分の体を動かす休憩が入ります。",
+  "cadence.hours": "つまり、{every}分ごとに{sec}秒の短い休憩、約{n}時間ごとに{len}分の体を動かす休憩が入ります。",
+  "cadence.minutes": "つまり、{every}分ごとに{sec}秒の短い休憩、約{n}分ごとに{len}分の体を動かす休憩が入ります。",
+  "unit.min": "{n}分",
+  "unit.sec": "{n}秒",
+  "aria.less": "減らす",
+  "aria.more": "増やす",
+  "card.during": "休憩中",
+  "set.heads_up": "事前に知らせる",
+  "set.heads_up_sub": "10〜30秒前に、延期とスキップのボタン付きで小さく通知します",
+  "set.postpone": "延期を許可",
+  "set.postpone_sub": "1回の休憩につき2回まで（短い休憩は2分、体を動かす休憩は5分）",
+  "set.strict": "厳格モード",
+  "set.strict_sub": "スキップも延期もできません",
+  "set.all_screens": "すべての画面を覆う",
+  "set.sound": "サウンド",
+  "sound.chime": "チャイム",
+  "sound.bell": "ベル",
+  "sound.soft": "ソフト",
+  "sound.none": "オフ",
+  "set.volume": "音量",
+  "btn.play": "再生",
+  "card.screen": "休憩画面",
+  "set.background": "背景",
+  "set.background_sub": "ほかの画面も同じ雰囲気になります",
+  "tile.theme": "テーマ",
+  "tile.your_image": "自分の画像",
+  "tile.add_image": "画像を追加",
+  "color.pine": "松葉色",
+  "color.teal": "青緑",
+  "color.slate": "スレート",
+  "color.indigo": "藍色",
+  "color.plum": "プラム",
+  "color.wine": "ワイン",
+  "color.walnut": "くるみ色",
+  "color.graphite": "グラファイト",
+  "card.day": "一日の過ごし方に合わせる",
+  "set.away": "離席を休憩とみなすまでの時間",
+  "set.away_sub": "戻るとタイマーが最初から始まります",
+  "set.start_windows": "Windowsと同時に起動",
+  "set.appearance": "外観",
+  "theme.system": "システム",
+  "theme.light": "ライト",
+  "theme.dark": "ダーク",
+  "set.language": "言語",
+  "set.language_sub": "選ばない場合はWindowsの言語になります",
+  "lang.system": "Windowsと同じ",
+  "set.shortcuts": "ショートカット",
+  "set.shortcuts_sub": "ショートカットをクリックして、新しいキーを押してください",
+  "card.updates": "更新",
+  "btn.install": "インストール",
+  "update.available": "バージョン{v}が利用できます",
+  "update.notes_default": "新しいBrightPauseをインストールできます。",
+  "update.offline": "BrightPauseは、頼まれないかぎりインターネットに接続しません。",
+  "btn.check": "更新を確認",
+  "set.auto_update": "自動更新",
+  "set.auto_update_sub": "確認は1日1回までです",
+  "update.checking": "確認中...",
+  "update.installing": "インストール中です。BrightPauseは再起動します。",
+  "update.latest": "最新バージョンです（確認：{when}）。",
+  "update.error": "確認できませんでした：{msg}",
+  "update.last": "最終確認：{when}",
+  "card.why": "この休憩の理由",
+  "why.intro": "短い休憩は目を休めたり体をほぐしたりするため、体を動かす休憩は椅子から離れるためのものです。参考にした情報：",
+  "src.aoa": "American Optometric Association：20-20-20ルール",
+  "src.aao": "American Academy of Ophthalmology：コンピューターと目の疲れ",
+  "src.albulescu": "Albulescu et al. 2022、短い休憩と心身の調子（PLOS ONE）",
+  "src.dunstan": "Dunstan et al. 2012、座りっぱなしを中断する効果（Diabetes Care）",
+  "src.ccohs": "Canadian Centre for Occupational Health and Safety：座って働くこと",
+  "src.stretch": "Canadian Centre for Occupational Health and Safety：職場でのストレッチ",
+  "toast.saved": "保存しました",
+  "break.seconds": "{n}秒",
+  "break.minutes": "{n}分",
+  "break.source": "出典：",
+  "break.challenge": "ちょっとしたチャレンジ",
+  "break.postpone": "{n}分延期",
+  "break.skip": "この休憩をスキップ",
+  "break.esc": "Escでスキップ",
+  "break.strict": "厳格モードがオンです。休憩は最後まで続きます。",
+  "status.in_call": "通話中：終わるまで休憩を待ちます",
+  "set.calls": "通話中は待つ",
+  "set.calls_sub": "ほかのアプリがマイクを使っている間は休憩しません",
+  "welcome.title": "BrightPauseへようこそ",
+  "welcome.text": "20分ごとに、目を休めたり体をほぐしたりする20秒の休憩が入ります。約1時間に1回は、体を動かす長めの休憩です。設定は下で変更でき、すぐに保存されます。BrightPauseは通知領域にあります。",
+  "welcome.ok": "わかりました",
+  "short.break_now": "今すぐ休憩",
+  "short.pause": "1時間停止または再開",
+  "short.skip": "現在の休憩をスキップ",
+  "short.press": "キーを押してください...",
+  "short.taken": "{keys}はほかのアプリで使われています。",
+  "short.duplicate": "{keys}はほかの操作で使われています。",
+  "short.need_modifier": "Ctrl、Alt、Shiftのいずれかと一緒に押してください。",
+  "key.ctrl": "Ctrl",
+  "key.shift": "Shift",
+  "key.alt": "Alt",
+  "tips": {
+    "far-look": {
+      "title": "遠くを見る",
+      "text": "6メートル以上離れたものを選び、時間が来るまで眺めましょう。"
+    },
+    "window": {
+      "title": "窓の外へ",
+      "text": "外に見えるいちばん遠いものを探して、そこに目を向けたままにしましょう。"
+    },
+    "blink": {
+      "title": "ゆっくりまばたき",
+      "text": "画面を見ている間はまばたきがぐっと減り、目が乾きます。ゆっくり、しっかり10回閉じましょう。"
+    },
+    "near-far": {
+      "title": "近く、そして遠く",
+      "text": "自分の親指を見て、次に部屋の向こう側のものを見ます。数秒ごとに切り替えましょう。"
+    },
+    "eyes-closed": {
+      "title": "目を閉じる",
+      "text": "ゆっくり4回呼吸する間、閉じたままにしましょう。"
+    },
+    "glare": {
+      "title": "映り込みはありませんか",
+      "text": "窓や照明が画面に映っていませんか。休憩のあとで、画面の向きか照明の位置を変えましょう。"
+    },
+    "brightness": {
+      "title": "部屋の明るさに合わせる",
+      "text": "部屋より明るい画面は目に負担がかかります。休憩のあとで調整しましょう。"
+    },
+    "arms-length": {
+      "title": "腕の長さの距離",
+      "text": "腕を前に伸ばし、指先が画面に届くか届かないかが目安です。違っていたら画面か椅子を動かしましょう。"
+    },
+    "short-breaks": {
+      "title": "短い休憩にも意味がある",
+      "text": "数分以下の休憩でも、疲れがやわらぐことがあります。今回は画面から目を離しましょう。"
+    },
+    "posture": {
+      "title": "姿勢をチェック",
+      "text": "背もたれに寄りかかり、足の裏を床につけます。画面の上端は目の高さより少し下が目安です。"
+    },
+    "shift": {
+      "title": "座り方を変える",
+      "text": "組んだ足をほどき、重心を移して、別の姿勢で座り直しましょう。"
+    },
+    "stand-up": {
+      "title": "立ち上がる",
+      "text": "椅子から立って背筋を伸ばし、時間が来るまで部屋の向こう側を見ましょう。"
+    },
+    "shoulders": {
+      "title": "肩の力を抜く",
+      "text": "肩をすとんと落とし、あごをゆるめて、ゆっくり息を吐きます。もう一度どうぞ。"
+    },
+    "shoulder-rolls": {
+      "title": "肩を回す",
+      "text": "部屋の向こう側を見ながら、肩を後ろへゆっくり5回まわしましょう。"
+    },
+    "blades": {
+      "title": "肩甲骨を寄せる",
+      "text": "左右の肩甲骨を5秒間寄せて、ゆるめます。3回どうぞ。"
+    },
+    "open-chest": {
+      "title": "胸を開く",
+      "text": "背中の後ろで手を組み、肩を後ろに引いて10秒間キープしましょう。"
+    },
+    "neck": {
+      "title": "肩越しに振り返る",
+      "text": "頭をゆっくり回して、肩越しに後ろを見ます。ひと呼吸おいて、反対側もどうぞ。"
+    },
+    "head-tilt": {
+      "title": "耳を肩へ",
+      "text": "軽く伸びを感じるところまで頭を横に倒します。2呼吸キープして、反対側もどうぞ。"
+    },
+    "reach-up": {
+      "title": "天井へ手を伸ばす",
+      "text": "両腕を上に伸ばして10秒間キープし、すとんと下ろしましょう。"
+    },
+    "seated-side": {
+      "title": "体の横を伸ばす",
+      "text": "片腕を頭の上から反対側へ伸ばし、体を倒します。数秒キープして、反対側もどうぞ。"
+    },
+    "seated-twist": {
+      "title": "やさしくひねる",
+      "text": "背筋を伸ばし、背もたれに手を添えて横を向きます。2呼吸キープして、反対側もどうぞ。"
+    },
+    "hands": {
+      "title": "手を開く",
+      "text": "指を大きく広げて少し止め、軽くこぶしを握ります。5回どうぞ。"
+    },
+    "wrist-bend": {
+      "title": "手首を伸ばす",
+      "text": "片腕を前に伸ばし、もう片方の手で手首を下へそっと5秒間曲げます。反対の手もどうぞ。"
+    },
+    "ankles": {
+      "title": "足首を回す",
+      "text": "片足を上げて足首を5回まわし、反対の足もどうぞ。"
+    },
+    "toe-rise": {
+      "title": "つま先立ち",
+      "text": "立って机につかまり、時間が来るまで、かかとをゆっくり上げ下げしましょう。"
+    },
+    "breaths": {
+      "title": "ゆっくり3回呼吸",
+      "text": "画面から目を離します。静かに吸って、少し長めに吐きましょう。3回どうぞ。"
+    },
+    "sip": {
+      "title": "水を飲む",
+      "text": "何口か飲みましょう。グラスが空なら、次の体を動かす休憩のときに持っていきましょう。"
+    },
+    "walk": {
+      "title": "少し歩く",
+      "text": "屋内でも外でも、時間が来るまで歩きましょう。1時間に5分ほど立って動くのはよい習慣です。"
+    },
+    "break-up-sitting": {
+      "title": "食後に歩く",
+      "text": "小規模な研究では、20分ごとに2分軽く歩くと、食後の血糖値が低く抑えられました。"
+    },
+    "no-phone": {
+      "title": "スマホは置いて",
+      "text": "スマホを持たずに歩き回りましょう。別の画面を見ても、目は休まりません。"
+    },
+    "outside": {
+      "title": "外の空気を吸う",
+      "text": "数分間、外に出ましょう。難しければ、窓を開けて遠くを眺めましょう。"
+    },
+    "water": {
+      "title": "遠回りして水をくむ",
+      "text": "グラスに水をくみ、いちばん遠い道を通って戻りましょう。"
+    },
+    "stairs": {
+      "title": "階段を使う",
+      "text": "1、2階分をゆっくり上り下りしましょう。階段がなければ、いちばん遠い部屋まで往復しましょう。"
+    },
+    "march": {
+      "title": "その場で足踏み",
+      "text": "腕を振って1分間足踏みします。少し休んで、時間が来るまで続けましょう。"
+    },
+    "squats": {
+      "title": "スクワットとかかと上げ",
+      "text": "ゆっくりスクワットを10回、続けてかかと上げを10回。机につかまっても大丈夫です。休んでもう一度どうぞ。"
+    },
+    "wall-push": {
+      "title": "壁で腕立て",
+      "text": "胸の高さで壁に手をつき、ゆっくり10回腕立てをします。休んでもう一度どうぞ。"
+    },
+    "reach": {
+      "title": "全身を伸ばす",
+      "text": "立って上に伸び、左右に体を倒し、最後に胸を開きます。それぞれ10〜20秒キープしましょう。"
+    },
+    "calf-stretch": {
+      "title": "ふくらはぎを伸ばす",
+      "text": "壁に手をつき、片足を後ろに引いてかかとを床へ。20秒前に傾き、足を替えたら、少し歩きましょう。"
+    },
+    "hips": {
+      "title": "股関節をほぐす",
+      "text": "片足を大きく前に出し、前のひざを曲げます。20秒キープして足を替え、そのあと少し歩きましょう。"
+    },
+    "arm-swings": {
+      "title": "体をほぐす",
+      "text": "立って1分間腕を振り、次に体をゆっくり左右にひねります。最後に少し歩きましょう。"
+    },
+    "song": {
+      "title": "1曲だけ",
+      "text": "好きな曲をかけて、終わるまで自由に体を動かしましょう。"
+    },
+    "tidy": {
+      "title": "小さな用事をひとつ",
+      "text": "お皿を洗う、植物に水をやる、机を片づける。立ってすることなら何でもかまいません。"
+    },
+    "talk": {
+      "title": "だれかと話す",
+      "text": "近くの人に会いに行くか、友だちに電話して、話しながら歩きましょう。"
+    },
+    "four-six": {
+      "title": "4で吸って6で吐く",
+      "text": "机から離れます。4つ数えながら吸い、6つ数えながら吐く呼吸を2、3分続けましょう。"
+    }
+  }
+}

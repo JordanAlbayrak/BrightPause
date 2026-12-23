@@ -1,0 +1,331 @@
+{
+  "language_name": "简体中文",
+  "time_format": "%H:%M",
+  "kind.eye": "护眼休息",
+  "kind.short": "短休息",
+  "kind.long": "活动休息",
+  "status.starting": "正在启动...",
+  "status.next_mini": "下一次：短休息，{when}",
+  "status.next_long": "下一次：活动休息，{when}",
+  "status.soon": "不到 1 分钟后",
+  "status.in_min": "{n} 分钟后",
+  "status.on_mini": "短休息中",
+  "status.on_long": "活动休息中",
+  "status.paused_until": "已暂停至 {time}",
+  "status.paused": "已暂停",
+  "notify.title": "{n} 秒后开始{kind}",
+  "notify.body": "先把这句话写完，BrightPause 随后会遮住屏幕。",
+  "heads.snooze": "推迟 {n} 分钟",
+  "heads.skip": "跳过",
+  "tray.break_now": "立即休息",
+  "tray.reset": "重新开始计时",
+  "tray.pause_30": "暂停 30 分钟",
+  "tray.pause_60": "暂停 1 小时",
+  "tray.pause_morning": "暂停到明天",
+  "tray.pause_more": "暂停更久",
+  "tray.pause_120": "2 小时",
+  "tray.pause_forever": "直到我恢复",
+  "tray.resume": "恢复休息提醒",
+  "tray.settings": "设置和统计...",
+  "tray.quit": "退出 BrightPause",
+  "err.image": "无法使用这张图片。",
+  "update.unconfigured": "此版本未设置更新。",
+  "update.store": "更新通过 Microsoft Store 提供。",
+  "update.none_found": "没有找到更新。",
+  "hero.label": "今天的休息次数",
+  "hero.week": "最近 7 天的休息次数",
+  "today.skipped": "跳过 {n} 次",
+  "today.postponed": "推迟 {n} 次",
+  "today.streak": "连续 {n} 天",
+  "today.nice": "做得不错。",
+  "today.first": "第一次休息马上就到。",
+  "btn.break_now": "立即休息",
+  "btn.resume": "恢复休息提醒",
+  "pause.label": "暂停",
+  "pause.30": "30 分钟",
+  "pause.60": "1 小时",
+  "pause.morning": "到明天",
+  "card.breaks": "休息",
+  "set.eye_every": "短休息间隔",
+  "set.eye_every_sub": "让视线离开屏幕",
+  "set.eye_lasts": "短休息时长",
+  "set.move": "活动休息",
+  "set.move_sub": "每隔几次替换一次短休息",
+  "set.move_2": "每 2 次",
+  "set.move_3": "每 3 次",
+  "set.move_4": "每 4 次",
+  "set.move_lasts": "活动休息时长",
+  "cadence.hour": "也就是：每 {every} 分钟短休息 {sec} 秒，大约每小时活动休息 {len} 分钟。",
+  "cadence.hours": "也就是：每 {every} 分钟短休息 {sec} 秒，大约每 {n} 小时活动休息 {len} 分钟。",
+  "cadence.minutes": "也就是：每 {every} 分钟短休息 {sec} 秒，大约每 {n} 分钟活动休息 {len} 分钟。",
+  "unit.min": "{n} 分钟",
+  "unit.sec": "{n} 秒",
+  "aria.less": "减少",
+  "aria.more": "增加",
+  "card.during": "休息期间",
+  "set.heads_up": "提前提醒我",
+  "set.heads_up_sub": "提前 10 到 30 秒显示小提示，可以推迟或跳过",
+  "set.postpone": "允许推迟",
+  "set.postpone_sub": "每次休息最多两次：短休息 2 分钟，活动休息 5 分钟",
+  "set.strict": "严格模式",
+  "set.strict_sub": "不能跳过或推迟",
+  "set.all_screens": "遮住所有屏幕",
+  "set.sound": "声音",
+  "sound.chime": "风铃",
+  "sound.bell": "铃声",
+  "sound.soft": "柔和",
+  "sound.none": "关闭",
+  "set.volume": "音量",
+  "btn.play": "试听",
+  "card.screen": "休息画面",
+  "set.background": "背景",
+  "set.background_sub": "其他屏幕会与它保持一致",
+  "tile.theme": "主题",
+  "tile.your_image": "你的图片",
+  "tile.add_image": "添加图片",
+  "color.pine": "松绿",
+  "color.teal": "蓝绿",
+  "color.slate": "石板灰",
+  "color.indigo": "靛蓝",
+  "color.plum": "梅紫",
+  "color.wine": "酒红",
+  "color.walnut": "胡桃色",
+  "color.graphite": "石墨色",
+  "card.day": "配合你的一天",
+  "set.away": "离开多久算一次休息",
+  "set.away_sub": "回来后重新开始计时",
+  "set.start_windows": "随 Windows 启动",
+  "set.appearance": "外观",
+  "theme.system": "跟随系统",
+  "theme.light": "浅色",
+  "theme.dark": "深色",
+  "set.language": "语言",
+  "set.language_sub": "默认跟随 Windows，也可以自己选择",
+  "lang.system": "与 Windows 相同",
+  "set.shortcuts": "快捷键",
+  "set.shortcuts_sub": "点击一个快捷键，然后按下新的按键",
+  "card.updates": "更新",
+  "btn.install": "安装",
+  "update.available": "新版本 {v} 可用",
+  "update.notes_default": "新版 BrightPause 已可安装。",
+  "update.offline": "除非你要求，BrightPause 不会联网。",
+  "btn.check": "检查更新",
+  "set.auto_update": "自动更新",
+  "set.auto_update_sub": "每天最多检查一次",
+  "update.checking": "正在检查...",
+  "update.installing": "正在安装。BrightPause 将重新启动。",
+  "update.latest": "已是最新版本（检查时间：{when}）。",
+  "update.error": "无法检查：{msg}",
+  "update.last": "上次检查：{when}。",
+  "card.why": "为什么这样休息",
+  "why.intro": "短休息让眼睛放松，或让身体舒展。活动休息让你离开椅子。建议来自：",
+  "src.aoa": "American Optometric Association：20-20-20 法则",
+  "src.aao": "American Academy of Ophthalmology：电脑与眼疲劳",
+  "src.albulescu": "Albulescu et al. 2022，微休息与身心状态（PLOS ONE）",
+  "src.dunstan": "Dunstan et al. 2012，打断久坐（Diabetes Care）",
+  "src.ccohs": "Canadian Centre for Occupational Health and Safety：坐姿工作",
+  "src.stretch": "Canadian Centre for Occupational Health and Safety：工位上的拉伸",
+  "toast.saved": "已保存",
+  "break.seconds": "{n} 秒",
+  "break.minutes": "{n} 分钟",
+  "break.source": "来源：",
+  "break.challenge": "一个小挑战",
+  "break.postpone": "推迟 {n} 分钟",
+  "break.skip": "跳过这次休息",
+  "break.esc": "按 Esc 跳过",
+  "break.strict": "严格模式已开启：这次休息会持续到结束。",
+  "status.in_call": "通话中：结束后再休息",
+  "set.calls": "通话时等待",
+  "set.calls_sub": "其他应用使用麦克风时不休息",
+  "welcome.title": "欢迎使用 BrightPause",
+  "welcome.text": "每 20 分钟有一次 20 秒的休息，让眼睛放松或让身体舒展；大约每小时有一次更长的休息，让你起来活动。可以在下面更改任何设置，更改会立即保存。BrightPause 位于通知区域。",
+  "welcome.ok": "知道了",
+  "short.break_now": "立即休息",
+  "short.pause": "暂停 1 小时或恢复",
+  "short.skip": "跳过当前休息",
+  "short.press": "请按键...",
+  "short.taken": "{keys} 已被其他应用使用。",
+  "short.duplicate": "{keys} 已用于其他操作。",
+  "short.need_modifier": "请同时按住 Ctrl、Alt 或 Shift。",
+  "key.ctrl": "Ctrl",
+  "key.shift": "Shift",
+  "key.alt": "Alt",
+  "tips": {
+    "far-look": {
+      "title": "看看远处",
+      "text": "选一个至少 6 米外的东西，一直看着它，直到时间结束。"
+    },
+    "window": {
+      "title": "看看窗外",
+      "text": "找到窗外你能看见的最远的东西，让视线停在那里。"
+    },
+    "blink": {
+      "title": "慢慢眨眼",
+      "text": "看屏幕时眨眼会少很多，眼睛容易干。慢慢地把眼睛完全闭上，做十次。"
+    },
+    "near-far": {
+      "title": "先近后远",
+      "text": "先看自己的拇指，再看房间另一头的东西。每隔几秒换一次。"
+    },
+    "eyes-closed": {
+      "title": "闭上眼睛",
+      "text": "闭着眼睛，慢慢呼吸四次。"
+    },
+    "glare": {
+      "title": "屏幕反光吗？",
+      "text": "屏幕上有窗户或灯的反光吗？休息后转一下屏幕，或挪一下灯。"
+    },
+    "brightness": {
+      "title": "与房间亮度一致",
+      "text": "屏幕比房间亮，眼睛会更吃力。休息后调整一下亮度。"
+    },
+    "arms-length": {
+      "title": "一臂的距离",
+      "text": "向前伸手，指尖应该刚好快碰到屏幕。如果不是，就挪一下屏幕或椅子。"
+    },
+    "short-breaks": {
+      "title": "短休息也有用",
+      "text": "哪怕只休息几分钟甚至更短，也可能减轻疲劳。这一次，让视线离开屏幕。"
+    },
+    "posture": {
+      "title": "检查坐姿",
+      "text": "背靠椅背，双脚平放。屏幕上沿应略低于眼睛的高度。"
+    },
+    "shift": {
+      "title": "换个坐姿",
+      "text": "放下跷着的腿，挪一挪重心，换一个新的姿势。"
+    },
+    "stand-up": {
+      "title": "站起来",
+      "text": "离开椅子，站直身体，看着房间另一头，直到时间结束。"
+    },
+    "shoulders": {
+      "title": "放松肩膀",
+      "text": "让肩膀自然下沉，松开咬紧的牙关，慢慢呼气。然后再来一次。"
+    },
+    "shoulder-rolls": {
+      "title": "转动肩膀",
+      "text": "看着房间另一头，慢慢向后转动肩膀五次。"
+    },
+    "blades": {
+      "title": "夹紧肩胛骨",
+      "text": "把两侧肩胛骨向中间夹紧五秒，然后放松。做三次。"
+    },
+    "open-chest": {
+      "title": "打开胸口",
+      "text": "双手在背后交握，肩膀向后拉，保持十秒。"
+    },
+    "neck": {
+      "title": "回头看看",
+      "text": "慢慢转头，从一侧肩膀上方向后看。停留一次呼吸，再转向另一侧。"
+    },
+    "head-tilt": {
+      "title": "耳朵靠向肩膀",
+      "text": "头向一侧倾斜，直到感到轻微拉伸。保持两次呼吸，再换另一侧。"
+    },
+    "reach-up": {
+      "title": "伸向天花板",
+      "text": "双臂向上伸展，保持十秒，然后让手臂自然落下。"
+    },
+    "seated-side": {
+      "title": "侧身拉伸",
+      "text": "一只手臂从头顶伸向另一侧，身体跟着侧弯。保持几秒，再换另一侧。"
+    },
+    "seated-twist": {
+      "title": "轻轻转身",
+      "text": "坐直，一只手扶着椅背，转向一侧。保持两次呼吸，再换另一侧。"
+    },
+    "hands": {
+      "title": "张开双手",
+      "text": "把手指尽量张开，停一下，再轻轻握拳。做五次。"
+    },
+    "wrist-bend": {
+      "title": "拉伸手腕",
+      "text": "伸直一只手臂，用另一只手把手腕轻轻向下压五秒。然后换手。"
+    },
+    "ankles": {
+      "title": "转动脚踝",
+      "text": "抬起一只脚，转动脚踝五圈，再换另一只。"
+    },
+    "toe-rise": {
+      "title": "踮起脚尖",
+      "text": "站起来扶着桌子，慢慢踮起脚尖再放下，直到时间结束。"
+    },
+    "breaths": {
+      "title": "慢慢呼吸三次",
+      "text": "让视线离开屏幕。轻轻吸气，再稍长一些地呼气。做三次。"
+    },
+    "sip": {
+      "title": "喝点水",
+      "text": "喝几口水。如果杯子空了，下次活动休息时带上它。"
+    },
+    "walk": {
+      "title": "走一小会儿",
+      "text": "在室内或室外走一走，直到时间结束。大约每小时起来活动五分钟，是个好习惯。"
+    },
+    "break-up-sitting": {
+      "title": "饭后走一走",
+      "text": "一项小型研究发现，每 20 分钟轻松走两分钟，饭后血糖会更低。"
+    },
+    "no-phone": {
+      "title": "放下手机",
+      "text": "不带手机，四处走走。换一块屏幕看，眼睛还是得不到休息。"
+    },
+    "outside": {
+      "title": "透透气",
+      "text": "到外面待几分钟。如果不方便，就打开窗户看看远处。"
+    },
+    "water": {
+      "title": "绕远路去接水",
+      "text": "把杯子接满水，再走最远的路回来。"
+    },
+    "stairs": {
+      "title": "走走楼梯",
+      "text": "不慌不忙地上下一两层楼。没有楼梯？走到最远的房间再回来。"
+    },
+    "march": {
+      "title": "原地踏步",
+      "text": "摆动双臂，踏步一分钟。稍作休息，再继续，直到时间结束。"
+    },
+    "squats": {
+      "title": "深蹲和提踵",
+      "text": "慢慢做十个深蹲，再踮脚尖十次，需要时可以扶着桌子。休息一下，再重复。"
+    },
+    "wall-push": {
+      "title": "靠墙俯卧撑",
+      "text": "双手撑在与胸同高的墙面上，慢慢做十个俯卧撑。休息一下，再重复。"
+    },
+    "reach": {
+      "title": "全身拉伸",
+      "text": "站起来，向上伸展，再向两侧弯，最后打开胸口。每个动作保持 10 到 20 秒。"
+    },
+    "calf-stretch": {
+      "title": "拉伸小腿",
+      "text": "双手扶墙，一只脚后撤，脚跟着地。身体前倾 20 秒，换脚，然后走一走。"
+    },
+    "hips": {
+      "title": "放松髋部",
+      "text": "向前迈一大步，弯曲前腿膝盖。保持 20 秒，换腿，然后走一走。"
+    },
+    "arm-swings": {
+      "title": "活动开来",
+      "text": "站着摆动双臂一分钟，再慢慢左右转身。最后走一小会儿。"
+    },
+    "song": {
+      "title": "一首歌",
+      "text": "放一首你喜欢的歌，想怎么动就怎么动，直到歌曲结束。"
+    },
+    "tidy": {
+      "title": "一件小家务",
+      "text": "洗几个盘子、浇浇花，或收拾一下桌子。只要是站着做的事都算。"
+    },
+    "talk": {
+      "title": "找人聊聊",
+      "text": "去看看附近的人，或给朋友打个电话，边走边聊。"
+    },
+    "four-six": {
+      "title": "吸气四拍，呼气六拍",
+      "text": "离开桌子。吸气时数到四，呼气时数到六，持续两三分钟。"
+    }
+  }
+}
