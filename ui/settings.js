@@ -42,6 +42,10 @@ function render() {
   for (const el of document.querySelectorAll('input[type="radio"]')) el.checked = String(settings[el.name]) === el.value;
   document.querySelector('input[data-key="volume"]').value = settings.volume;
   $('language').value = settings.language;
+  const secs = settings.mini_length_sec;
+  const short = secs >= 60 ? t('break.minutes', { n: Math.round(secs / 60) }) : t('break.seconds', { n: secs });
+  $('break-short').textContent = `${t('kind.short')} · ${short}`;
+  $('break-long').textContent = `${t('kind.long')} · ${t('break.minutes', { n: settings.long_length_min })}`;
   document.querySelector('input[data-key="allow_postpone"]').disabled = settings.strict;
   applyTheme();
   cadence();
