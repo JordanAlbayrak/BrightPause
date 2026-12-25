@@ -46,6 +46,7 @@ fn kind_key(kind: Kind) -> &'static str {
 
 #[derive(Clone, Serialize)]
 struct BreakInfo {
+    id: u64,
     kind: Kind,
     label: String,
     length: f64,
@@ -123,12 +124,31 @@ fn log_event(app: &AppHandle, event: &Event) {
         Event::Held { kind, seconds } => format!("{} held {seconds} s: {}", kind_name(*kind), screen_context(busy.as_deref())),
         Event::BreakStarted { kind, length, .. } => format!("{} started ({length} s): {}", kind_name(*kind), screen_context(None)),
         Event::BreakEnded { kind, outcome } => format!("{} ended: {outcome:?}", kind_name(*kind)).to_lowercase(),
+        Event::BreakFailed { kind } => format!("{} given up: the break page did not load", kind_name(*kind)),
         Event::IdleReset => "away from the keyboard: timer restarted".into(),
         Event::Paused { until: Some(_) } => "paused for a while".into(),
         Event::Paused { until: None } => "paused".into(),
         Event::Resumed => "resumed".into(),
     };
     eventlog::write(&state.dir, &text);
+}
+
+// Opening, showing and closing break windows happen one at a time. Never taken on the main thread,
+// because the holder waits for it.
+static WINDOWS: Mutex<()> = Mutex::new(());
+// The last break whose window is built and placed; the page can be ready slightly earlier.
+// One change to the timer at a time, together with what it does on screen. Never taken on the main thread.
+static ACTIONS: Mutex<()> = Mutex::new(());
+static BUILT: std::sync::atomic::AtomicU64 = std::sync::atomic::AtomicU64::new(0);
+static NEXT_ID: std::sync::atomic::AtomicU64 = std::sync::atomic::AtomicU64::new(1);
+
+fn current_id(app: &AppHandle) -> Option<u64> {
+    app.state::<AppState>().inner.lock().unwrap().current.as_ref().map(|c| c.id)
+}
+
+fn act_later(app: &AppHandle, id: &str) {
+    let (app, id) = (app.clone(), id.to_string());
+    std::thread::spawn(move || act(&app, &id));
 }
 
 fn handle(app: &AppHandle, events: Vec<Event>) {
@@ -147,32 +167,38 @@ fn handle(app: &AppHandle, events: Vec<Event>) {
             }
             Event::Held { .. } => {}
             Event::BreakStarted { kind, length, can_postpone } => {
-                let (all_screens, sound_name, volume) = {
+                let id = NEXT_ID.fetch_add(1, std::sync::atomic::Ordering::Relaxed);
+                {
                     let mut inner = state.inner.lock().unwrap();
                     let item = inner.rotation.pick(kind);
                     let s = inner.settings.clone();
                     let lang = lang_of(&s);
+                    let manual = inner.sched.is_manual();
                     inner.current = Some(BreakInfo {
+                        id,
                         kind,
                         label: i18n::t(lang, item.label_key()),
                         length,
                         ends_at_ms: (now() + length) * 1000.0,
                         item: i18n::tip(lang, &item),
                         can_postpone,
-                        can_skip: !s.strict,
+                        can_skip: !s.strict || manual,
                         theme: s.theme.clone(),
                         background: s.background.clone(),
                         lang: lang.into(),
                     });
-                    (s.all_screens, s.sound, s.volume)
-                };
-                open_break_windows(app, all_screens);
-                sound::play(&sound_name, volume);
+                }
+                let app = app.clone();
+                std::thread::spawn(move || open_break_window(&app, id));
             }
             Event::BreakEnded { kind, outcome } => {
                 state.inner.lock().unwrap().current = None;
                 close_break_windows(app);
                 let _ = stats::append(&state.history_path(), kind, outcome);
+            }
+            Event::BreakFailed { .. } => {
+                state.inner.lock().unwrap().current = None;
+                close_break_windows(app);
             }
             Event::IdleReset | Event::Paused { .. } | Event::Resumed => {}
         }
@@ -222,10 +248,10 @@ fn open_in_browser(url: tauri::webview::Url, _: tauri::webview::NewWindowFeature
     tauri::webview::NewWindowResponse::Deny
 }
 
-fn open_break_windows(app: &AppHandle, all_screens: bool) {
+fn open_break_window(app: &AppHandle, id: u64) {
     let monitors = app.available_monitors().unwrap_or_default();
     let Some(main) = app.primary_monitor().ok().flatten().or_else(|| monitors.first().cloned()) else { return };
-    let built = WebviewWindowBuilder::new(app, "break-0", WebviewUrl::App("break.html".into()))
+    let built = WebviewWindowBuilder::new(app, format!("break-{id}"), WebviewUrl::App("break.html".into()))
         .title("BrightPause break")
         .additional_browser_args(BROWSER_ARGS)
         .decorations(false)
@@ -236,7 +262,66 @@ fn open_break_windows(app: &AppHandle, all_screens: bool) {
         .visible(false)
         .on_new_window(open_in_browser)
         .build();
-    if let Ok(w) = built {
+    let one = WINDOWS.lock().unwrap();
+    match built {
+        Ok(w) if current_id(app) != Some(id) => {
+            let _ = w.destroy();
+        }
+        Ok(w) => {
+            let _ = w.set_position(*main.position());
+            let _ = w.set_size(*main.size());
+            BUILT.store(id, std::sync::atomic::Ordering::Release);
+        }
+        Err(e) => {
+            drop(one);
+            let state = app.state::<AppState>();
+            eventlog::write(&state.dir, &format!("break window failed: {e}"));
+            let _one = ACTIONS.lock().unwrap();
+            if current_id(app) == Some(id) {
+                let events = state.inner.lock().unwrap().sched.fail_break(now());
+                handle(app, events);
+            }
+        }
+    }
+}
+
+// The page has its text: start the clock, then show every screen at once.
+#[tauri::command]
+async fn break_ready(app: AppHandle, id: u64) -> Option<BreakInfo> {
+    tauri::async_runtime::spawn_blocking(move || break_ready_now(&app, id)).await.ok().flatten()
+}
+
+fn break_ready_now(app: &AppHandle, id: u64) -> Option<BreakInfo> {
+    while BUILT.load(std::sync::atomic::Ordering::Acquire) != id {
+        if current_id(app) != Some(id) {
+            return None;
+        }
+        std::thread::sleep(Duration::from_millis(10));
+    }
+    let state = app.state::<AppState>();
+    let _one = WINDOWS.lock().unwrap();
+    let (info, s) = {
+        let mut inner = state.inner.lock().unwrap();
+        if inner.current.as_ref()?.id != id {
+            return None;
+        }
+        let Some(ends) = inner.sched.break_visible(now()) else { return inner.current.clone() }; // the page was reloaded
+        let s = inner.settings.clone();
+        let current = inner.current.as_mut()?;
+        current.ends_at_ms = ends * 1000.0;
+        (current.clone(), s)
+    };
+    eventlog::write(&state.dir, "break on screen");
+    show_break_windows(app, id, s.all_screens);
+    sound::play(&s.sound, s.volume);
+    Some(info)
+}
+
+fn show_break_windows(app: &AppHandle, id: u64, all_screens: bool) {
+    let monitors = app.available_monitors().unwrap_or_default();
+    let Some(main) = app.primary_monitor().ok().flatten().or_else(|| monitors.first().cloned()) else { return };
+    if let Some(w) = app.get_webview_window(&format!("break-{id}")) {
+        // Again: a screen may have been plugged in or changed while the page loaded.
         let _ = w.set_position(*main.position());
         let _ = w.set_size(*main.size());
         let _ = w.show();
@@ -253,6 +338,7 @@ fn open_break_windows(app: &AppHandle, all_screens: bool) {
 }
 
 fn close_break_windows(app: &AppHandle) {
+    let _one = WINDOWS.lock().unwrap();
     for (label, w) in app.webview_windows() {
         if label.starts_with("break-") {
             let _ = w.destroy();
@@ -315,7 +401,13 @@ fn status_text(inner: &Inner, t: f64) -> (String, bool) {
     }
 }
 
+// The tray is only touched on the main thread, so nothing waits for it while holding its lock.
 fn update_tray(app: &AppHandle) {
+    let app2 = app.clone();
+    let _ = app.run_on_main_thread(move || update_tray_now(&app2));
+}
+
+fn update_tray_now(app: &AppHandle) {
     let state = app.state::<AppState>();
     let (text, paused) = status_text(&state.inner.lock().unwrap(), now());
     let dot = state.update.lock().unwrap().state == "available";
@@ -341,12 +433,14 @@ fn tomorrow_morning() -> f64 {
 }
 
 fn act(app: &AppHandle, id: &str) {
+    let _one = ACTIONS.lock().unwrap();
     let state = app.state::<AppState>();
     let t = now();
     let events = {
         let mut inner = state.inner.lock().unwrap();
         match id {
-            "break-now" => inner.sched.break_now(t),
+            "break-now" => inner.sched.break_now(t, Kind::Mini),
+            "break-long" => inner.sched.break_now(t, Kind::Long),
             "reset" => {
                 inner.sched.reset(t);
                 vec![]
@@ -388,7 +482,7 @@ fn act(app: &AppHandle, id: &str) {
 
 fn handle_args(app: &AppHandle, args: &[String], second_launch: bool) {
     let mut acted = false;
-    for (flag, id) in [("--break-now", "break-now"), ("--settings", "settings"), ("--skip", "skip"), ("--postpone", "postpone"), ("--pause", "pause-forever"), ("--resume", "resume"), ("--quit", "quit")] {
+    for (flag, id) in [("--break-now", "break-now"), ("--long-break", "break-long"), ("--settings", "settings"), ("--skip", "skip"), ("--postpone", "postpone"), ("--pause", "pause-forever"), ("--resume", "resume"), ("--quit", "quit")] {
         if args.iter().any(|a| a == flag) {
             let app2 = app.clone();
             std::thread::spawn(move || act(&app2, id));
@@ -532,6 +626,7 @@ async fn end_break(app: AppHandle, outcome: String) -> Result<(), String> {
     };
     if id == "taken" {
         let state = app.state::<AppState>();
+        let _one = ACTIONS.lock().unwrap();
         let events = state.inner.lock().unwrap().sched.end_break(now(), Outcome::Taken);
         handle(&app, events);
     } else {
@@ -603,7 +698,8 @@ async fn save_settings(app: AppHandle, settings: Settings) -> Result<Settings, S
         inner.settings = settings.clone();
     }
     apply_autostart(&app, settings.start_at_login);
-    if old.language != settings.language || old.shortcuts != settings.shortcuts {
+    let lengths = |s: &Settings| (s.mini_length_sec, s.long_length_min);
+    if old.language != settings.language || old.shortcuts != settings.shortcuts || lengths(&old) != lengths(&settings) {
         rebuild_menu(&app, &settings);
     }
     update_tray(&app);
@@ -632,6 +728,14 @@ async fn do_action(app: AppHandle, id: String) {
 
 type TrayMenu = (Menu<Wry>, MenuItem<Wry>, MenuItem<Wry>);
 
+// "Short break · 20 seconds"
+fn break_label(settings: &Settings, kind: Kind) -> String {
+    let lang = lang_of(settings);
+    let secs = settings.timing().length(kind).round() as u32;
+    let length = if secs >= 60 { i18n::fmt(lang, "break.minutes", &[("n", &((secs + 30) / 60).to_string())]) } else { i18n::fmt(lang, "break.seconds", &[("n", &secs.to_string())]) };
+    format!("{} · {length}", i18n::t(lang, kind_key(kind)))
+}
+
 fn build_menu(app: &AppHandle, settings: &Settings) -> tauri::Result<TrayMenu> {
     let lang = lang_of(settings);
     let tr = |key: &str| i18n::t(lang, key);
@@ -646,7 +750,8 @@ fn build_menu(app: &AppHandle, settings: &Settings) -> tauri::Result<TrayMenu> {
         &[
             &status,
             &PredefinedMenuItem::separator(app)?,
-            &item("break-now", "tray.break_now", accel(&sc.break_now))?,
+            &MenuItem::with_id(app, "break-now", break_label(settings, Kind::Mini), true, accel(&sc.break_now))?,
+            &MenuItem::with_id(app, "break-long", break_label(settings, Kind::Long), true, None::<&str>)?,
             &item("reset", "tray.reset", None)?,
             &PredefinedMenuItem::separator(app)?,
             &item("pause-30", "tray.pause_30", None)?,
@@ -663,6 +768,11 @@ fn build_menu(app: &AppHandle, settings: &Settings) -> tauri::Result<TrayMenu> {
 }
 
 fn rebuild_menu(app: &AppHandle, settings: &Settings) {
+    let (app2, settings) = (app.clone(), settings.clone());
+    let _ = app.run_on_main_thread(move || rebuild_menu_now(&app2, &settings));
+}
+
+fn rebuild_menu_now(app: &AppHandle, settings: &Settings) {
     let state = app.state::<AppState>();
     let mut tray = state.tray.lock().unwrap();
     if let (Some(t), Ok((menu, status, resume))) = (tray.as_mut(), build_menu(app, settings)) {
@@ -680,7 +790,7 @@ fn build_tray(app: &AppHandle, settings: &Settings) -> tauri::Result<TrayItems> 
         .tooltip("BrightPause")
         .menu(&menu)
         .show_menu_on_left_click(true)
-        .on_menu_event(|app, event| act(app, event.id.as_ref()))
+        .on_menu_event(|app, event| act_later(app, event.id.as_ref()))
         .build(app)?;
     Ok(TrayItems { tray, status, resume, last_text: String::new(), dot: false })
 }
@@ -709,7 +819,7 @@ fn register_hotkeys(app: &AppHandle, shortcuts: &settings::Shortcuts) {
             if event.state() == ShortcutState::Pressed {
                 let id = ACTIVE.lock().unwrap().iter().find(|(s, _)| s == shortcut).map(|(_, id)| *id);
                 if let Some(id) = id {
-                    act(app, id);
+                    act_later(app, id);
                 }
             }
         })
@@ -747,7 +857,7 @@ pub fn run() {
     let app = tauri::Builder::default()
         .plugin(tauri_plugin_single_instance::init(|app, args, _cwd| handle_args(app, &args, true)))
         .plugin(tauri_plugin_autostart::init(tauri_plugin_autostart::MacosLauncher::LaunchAgent, None))
-        .invoke_handler(tauri::generate_handler![take_welcome, play_sound, get_strings, suspend_hotkeys, resume_hotkeys, get_break, end_break, get_settings, save_settings, get_status, do_action, check_updates, install_update, set_background_image, get_background_image, set_side_picture])
+        .invoke_handler(tauri::generate_handler![take_welcome, play_sound, get_strings, suspend_hotkeys, resume_hotkeys, get_break, break_ready, end_break, get_settings, save_settings, get_status, do_action, check_updates, install_update, set_background_image, get_background_image, set_side_picture])
         .on_window_event(|window, event| {
             if let tauri::WindowEvent::CloseRequested { api, .. } = event {
                 if window.label().starts_with("break-") {
@@ -817,6 +927,7 @@ pub fn run() {
             std::thread::spawn(move || loop {
                 std::thread::sleep(Duration::from_secs(1));
                 let state = ah.state::<AppState>();
+                let one = ACTIONS.lock().unwrap();
                 let (events, auto) = {
                     let mut inner = state.inner.lock().unwrap();
                     let t = now();
@@ -836,6 +947,7 @@ pub fn run() {
                     (inner.sched.tick_busy(t, idle::idle_seconds(), busy), inner.settings.auto_update)
                 };
                 handle(&ah, events);
+                drop(one);
                 if auto && state.update.lock().unwrap().due(now()) {
                     start_check(&ah);
                 }
@@ -861,6 +973,15 @@ mod tests {
         let local = at.to_zoned_datetime(jiff::tz::TimeZone::system());
         assert_eq!((local.hour(), local.minute()), (7, 0));
         assert_eq!(local.date(), jiff::ZonedDateTime::now().date().tomorrow().unwrap());
+    }
+
+    #[test]
+    fn break_items_name_their_kind_and_length() {
+        let mut s = super::Settings { language: "en".into(), ..super::Settings::default() };
+        assert_eq!(super::break_label(&s, super::Kind::Mini), "Short break · 20 seconds");
+        assert_eq!(super::break_label(&s, super::Kind::Long), "Movement break · 5 minutes");
+        (s.language, s.mini_length_sec) = ("fr".into(), 90);
+        assert_eq!(super::break_label(&s, super::Kind::Mini), "Pause courte · 2 minutes");
     }
 
     #[test]

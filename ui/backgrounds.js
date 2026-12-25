@@ -20,7 +20,7 @@ function glow(ctx, w, h, [color, x, y, r, alpha]) {
   const g = ctx.createRadialGradient(x * w, y * h, 0, x * w, y * h, r * Math.max(w, h));
   ctx.globalAlpha = alpha;
   g.addColorStop(0, color);
-  g.addColorStop(1, 'transparent');
+  g.addColorStop(1, `${color}00`); // same colour at zero alpha; 'transparent' fades through grey
   ctx.fillStyle = g;
   ctx.fillRect(0, 0, w, h);
   ctx.globalAlpha = 1;

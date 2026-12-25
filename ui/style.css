@@ -128,7 +128,7 @@ h1, h2, p { margin: 0; }
 .week { display: flex; gap: 6px; align-items: end; height: 64px; }
 .week div { display: grid; justify-items: center; gap: 4px; font-size: 0.72rem; opacity: 0.9; }
 .week i { display: block; width: 14px; border-radius: 4px; background: var(--accent-ink); opacity: 0.85; min-height: 3px; }
-.row-actions { display: flex; gap: 10px; margin: 12px 0 0; }
+.row-actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 12px 0 0; }
 .row-actions > .btn { flex: 1; }
 .row-actions.pauses { align-items: center; margin: 10px 0 22px; }
 .row-actions.pauses > span { color: var(--muted); font-weight: 600; padding-right: 4px; }
