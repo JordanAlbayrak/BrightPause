@@ -25,6 +25,23 @@ function Get-Pr {
     $fields = 'state,isDraft,isCrossRepository,author,baseRefName,headRefOid,mergeable,title,body,statusCheckRollup'
     (Invoke-Native { gh pr view $Pr -R $repo --json $fields }) -join "`n" | ConvertFrom-Json
 }
+# Reads only the named checks: a failed claude-review from an earlier run must not end the wait.
+function Wait-Checks {
+    $deadline = (Get-Date).AddMinutes(30)
+    while ($true) {
+        $now = Get-Pr
+        if ($now.headRefOid -ne $sha) { Stop-Gate 'the branch changed while waiting' }
+        $waiting = @()
+        foreach ($name in $requiredChecks) {
+            $runs = @($now.statusCheckRollup | Where-Object name -eq $name)
+            if (-not $runs -or ($runs | Where-Object status -ne 'COMPLETED')) { $waiting += $name; continue }
+            if ($runs | Where-Object conclusion -ne 'SUCCESS') { Stop-Gate "check '$name' did not pass" }
+        }
+        if (-not $waiting) { return $now }
+        if ((Get-Date) -gt $deadline) { Stop-Gate "still waiting for: $($waiting -join ', ')" }
+        Start-Sleep 20
+    }
+}
 
 Set-Location (Split-Path $PSScriptRoot)
 $info = Get-Pr
@@ -43,7 +60,7 @@ if (-not $files) { Stop-Gate 'it changes nothing' }
 if (Invoke-Native { git diff --name-only $base $main }) { Stop-Gate 'main has newer changes; update the branch first' }
 
 Write-Host "Waiting for the checks on $($sha.Substring(0, 7))"
-gh pr checks $Pr -R $repo --watch --fail-fast --interval 20 | Out-Null
+Wait-Checks | Out-Null
 
 $work = Join-Path ([IO.Path]::GetTempPath()) "brightpause-review-$([guid]::NewGuid().ToString('N'))"
 New-Item -ItemType Directory $work | Out-Null
@@ -104,12 +121,9 @@ $state = if ($passed) { 'success' } else { 'failure' }
 Invoke-Native { gh api "repos/$repo/statuses/$sha" -f state=$state -f context=claude-review -f "description=$($blocking.Count) blocking" } | Out-Null
 if (-not $passed) { Stop-Gate "the review found $($blocking.Count) blocking problem(s)" }
 
-$info = Get-Pr
-if ($info.headRefOid -ne $sha) { Stop-Gate 'the branch changed during the review' }
-foreach ($name in $requiredChecks) {
-    $runs = @($info.statusCheckRollup | Where-Object name -eq $name)
-    if (-not $runs -or ($runs | Where-Object conclusion -ne 'SUCCESS')) { Stop-Gate "check '$name' has not passed" }
-}
+$info = Wait-Checks
+Invoke-Native { git fetch --quiet origin main } | Out-Null
+if ((Invoke-Native { git rev-parse origin/main }) -ne $main) { Stop-Gate 'main changed during the review; run this again' }
 if ($info.mergeable -ne 'MERGEABLE') { Stop-Gate "GitHub says it is $($info.mergeable)" }
 if ($files -match $ownerOnly) { Stop-Gate 'review and checks passed, but it changes the checks or this script, so the owner merges it' }
 if ($NoMerge) { Write-Host 'PASSED: ready to merge'; exit 0 }
