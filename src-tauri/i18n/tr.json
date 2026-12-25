@@ -1,0 +1,331 @@
+{
+  "language_name": "Türkçe",
+  "time_format": "%H:%M",
+  "kind.eye": "Göz molası",
+  "kind.short": "Kısa mola",
+  "kind.long": "Hareket molası",
+  "status.starting": "Başlatılıyor...",
+  "status.next_mini": "Sıradaki: kısa mola, {when}",
+  "status.next_long": "Sıradaki: hareket molası, {when}",
+  "status.soon": "bir dakikadan az kaldı",
+  "status.in_min": "{n} dk sonra",
+  "status.on_mini": "Kısa moladasın",
+  "status.on_long": "Hareket molasındasın",
+  "status.paused_until": "Duraklatıldı, devam saati: {time}",
+  "status.paused": "Duraklatıldı",
+  "notify.title": "{kind}: {n} saniye sonra",
+  "notify.body": "Cümleni bitir; ardından BrightPause ekranı kaplayacak.",
+  "heads.snooze": "{n} dk ertele",
+  "heads.skip": "Atla",
+  "tray.break_now": "Şimdi mola ver",
+  "tray.reset": "Sayacı yeniden başlat",
+  "tray.pause_30": "30 dakika duraklat",
+  "tray.pause_60": "1 saat duraklat",
+  "tray.pause_morning": "Yarına kadar duraklat",
+  "tray.pause_more": "Daha uzun duraklat",
+  "tray.pause_120": "2 saat",
+  "tray.pause_forever": "Ben devam ettirene kadar",
+  "tray.resume": "Molalara devam et",
+  "tray.settings": "Ayarlar ve istatistikler...",
+  "tray.quit": "BrightPause'dan çık",
+  "err.image": "Bu görsel kullanılamadı.",
+  "update.unconfigured": "Bu sürümde güncellemeler ayarlanmamış.",
+  "update.store": "Güncellemeler Microsoft Store'dan gelir.",
+  "update.none_found": "Güncelleme bulunamadı.",
+  "hero.label": "Bugün verilen molalar",
+  "hero.week": "Son 7 günde verilen molalar",
+  "today.skipped": "{n} atlandı",
+  "today.postponed": "{n} ertelendi",
+  "today.streak": "Üst üste {n} gün",
+  "today.nice": "Aferin sana.",
+  "today.first": "İlk molan yolda.",
+  "btn.break_now": "Şimdi mola ver",
+  "btn.resume": "Molalara devam et",
+  "pause.label": "Duraklat",
+  "pause.30": "30 dk",
+  "pause.60": "1 saat",
+  "pause.morning": "Yarına kadar",
+  "card.breaks": "Molalar",
+  "set.eye_every": "Kısa mola aralığı",
+  "set.eye_every_sub": "Gözlerini ekrandan ayır",
+  "set.eye_lasts": "Kısa mola süresi",
+  "set.move": "Hareket molası",
+  "set.move_sub": "Arada bir kısa molanın yerini alır",
+  "set.move_2": "2'de 1",
+  "set.move_3": "3'te 1",
+  "set.move_4": "4'te 1",
+  "set.move_lasts": "Hareket molası süresi",
+  "cadence.hour": "Yani: her {every} dakikada bir {sec} saniyelik kısa mola, yaklaşık saatte bir de {len} dakikalık hareket molası.",
+  "cadence.hours": "Yani: her {every} dakikada bir {sec} saniyelik kısa mola, yaklaşık {n} saatte bir de {len} dakikalık hareket molası.",
+  "cadence.minutes": "Yani: her {every} dakikada bir {sec} saniyelik kısa mola, yaklaşık {n} dakikada bir de {len} dakikalık hareket molası.",
+  "unit.min": "{n} dk",
+  "unit.sec": "{n} sn",
+  "aria.less": "Azalt",
+  "aria.more": "Artır",
+  "card.during": "Mola sırasında",
+  "set.heads_up": "Önceden haber ver",
+  "set.heads_up_sub": "10 ila 30 saniye önce, Ertele ve Atla düğmeli küçük bir bildirim",
+  "set.postpone": "Ertelemeye izin ver",
+  "set.postpone_sub": "Mola başına en fazla iki kez: kısa molada 2 dk, hareket molasında 5 dk",
+  "set.strict": "Katı mod",
+  "set.strict_sub": "Atlamak veya ertelemek yok",
+  "set.all_screens": "Tüm ekranları kapla",
+  "set.sound": "Ses",
+  "sound.chime": "Melodi",
+  "sound.bell": "Çan",
+  "sound.soft": "Yumuşak",
+  "sound.none": "Kapalı",
+  "set.volume": "Ses düzeyi",
+  "btn.play": "Dinle",
+  "card.screen": "Mola ekranı",
+  "set.background": "Arka plan",
+  "set.background_sub": "Diğer ekranlar da buna uyar",
+  "tile.theme": "Tema",
+  "tile.your_image": "Senin görselin",
+  "tile.add_image": "Görsel ekle",
+  "color.pine": "Çam",
+  "color.teal": "Camgöbeği",
+  "color.slate": "Arduvaz",
+  "color.indigo": "Çivit",
+  "color.plum": "Mürdüm",
+  "color.wine": "Bordo",
+  "color.walnut": "Ceviz",
+  "color.graphite": "Grafit",
+  "card.day": "Gün içinde",
+  "set.away": "Uzakta geçen süre şundan sonra mola sayılır",
+  "set.away_sub": "Döndüğünde sayaç baştan başlar",
+  "set.start_windows": "Windows ile başlat",
+  "set.appearance": "Görünüm",
+  "theme.system": "Sistem",
+  "theme.light": "Açık",
+  "theme.dark": "Koyu",
+  "set.language": "Dil",
+  "set.language_sub": "Sen seçmedikçe Windows'un dilini kullanır",
+  "lang.system": "Windows ile aynı",
+  "set.shortcuts": "Kısayollar",
+  "set.shortcuts_sub": "Bir kısayola tıkla, sonra yeni tuşlara bas",
+  "card.updates": "Güncellemeler",
+  "btn.install": "Yükle",
+  "update.available": "{v} sürümü hazır",
+  "update.notes_default": "BrightPause'un daha yeni bir sürümü yüklenmeye hazır.",
+  "update.offline": "BrightPause sen istemedikçe internete bağlanmaz.",
+  "btn.check": "Güncellemeleri denetle",
+  "set.auto_update": "Otomatik güncellemeler",
+  "set.auto_update_sub": "Günde en fazla bir kez denetler",
+  "update.checking": "Denetleniyor...",
+  "update.installing": "Yükleniyor. BrightPause yeniden başlayacak.",
+  "update.latest": "En son sürümü kullanıyorsun (denetim: {when}).",
+  "update.error": "Denetlenemedi: {msg}",
+  "update.last": "Son denetim: {when}.",
+  "card.why": "Neden bu molalar",
+  "why.intro": "Kısa molalar gözlerini dinlendirir veya bedenini gevşetir. Hareket molaları seni sandalyeden kaldırır. Önerilerin kaynakları:",
+  "src.aoa": "American Optometric Association: 20-20-20 kuralı",
+  "src.aao": "American Academy of Ophthalmology: bilgisayar ve göz yorgunluğu",
+  "src.albulescu": "Albulescu et al. 2022, mikro molalar ve iyi oluş (PLOS ONE)",
+  "src.dunstan": "Dunstan et al. 2012, oturmaya ara vermek (Diabetes Care)",
+  "src.ccohs": "Canadian Centre for Occupational Health and Safety: oturarak çalışmak",
+  "src.stretch": "Canadian Centre for Occupational Health and Safety: çalışma masasında esneme",
+  "toast.saved": "Kaydedildi",
+  "break.seconds": "{n} saniye",
+  "break.minutes": "{n} dakika",
+  "break.source": "Kaynak:",
+  "break.challenge": "Küçük bir görev",
+  "break.postpone": "{n} dk ertele",
+  "break.skip": "Bu molayı atla",
+  "break.esc": "Atlamak için Esc",
+  "break.strict": "Katı mod açık: bu mola sonuna kadar sürer.",
+  "status.in_call": "Görüşmedesin: mola bitmesini bekliyor",
+  "set.calls": "Görüşmelerde bekle",
+  "set.calls_sub": "Başka bir uygulama mikrofonu kullanırken mola yok",
+  "welcome.title": "BrightPause'a hoş geldin",
+  "welcome.text": "Her 20 dakikada bir, gözlerini dinlendirmen veya gevşemen için 20 saniyelik bir mola verilir; yaklaşık saatte bir de hareket etmen için daha uzun bir mola. Aşağıda istediğini değiştir, hemen kaydedilir. BrightPause bildirim alanında durur.",
+  "welcome.ok": "Anladım",
+  "short.break_now": "Şimdi mola ver",
+  "short.pause": "1 saat duraklat veya devam et",
+  "short.skip": "Şu anki molayı atla",
+  "short.press": "Tuşlara bas...",
+  "short.taken": "{keys} başka bir uygulama tarafından kullanılıyor.",
+  "short.duplicate": "{keys} başka bir işlem için kullanılıyor.",
+  "short.need_modifier": "Tuşla birlikte Ctrl, Alt veya Shift'i basılı tut.",
+  "key.ctrl": "Ctrl",
+  "key.shift": "Shift",
+  "key.alt": "Alt",
+  "tips": {
+    "far-look": {
+      "title": "Uzağa bak",
+      "text": "En az 6 metre uzakta bir şey seç ve süre bitene kadar ona bak."
+    },
+    "window": {
+      "title": "Pencereden dışarı",
+      "text": "Dışarıda görebildiğin en uzak şeyi bul ve gözlerini ondan ayırma."
+    },
+    "blink": {
+      "title": "Yavaşça göz kırp",
+      "text": "Ekran başında çok daha az göz kırparız, bu da gözleri kurutur. Gözlerini on kez yavaşça, tamamen kapat."
+    },
+    "near-far": {
+      "title": "Önce yakın, sonra uzak",
+      "text": "Başparmağına, sonra odanın öbür ucundaki bir şeye bak. Birkaç saniyede bir değiştir."
+    },
+    "eyes-closed": {
+      "title": "Gözlerini kapat",
+      "text": "Dört yavaş nefes boyunca kapalı tut."
+    },
+    "glare": {
+      "title": "Yansıma var mı?",
+      "text": "Ekranına pencere veya lamba mı yansıyor? Moladan sonra ekranı çevir ya da ışığın yerini değiştir."
+    },
+    "brightness": {
+      "title": "Odaya uydur",
+      "text": "Odadan daha parlak bir ekran gözlerini yorar. Moladan sonra parlaklığı ayarla."
+    },
+    "arms-length": {
+      "title": "Bir kol mesafesi",
+      "text": "Kolunu uzat: parmak uçların ekrana neredeyse değmeli. Değmiyorsa ekranı veya sandalyeni oynat."
+    },
+    "short-breaks": {
+      "title": "Kısa molalar da işe yarar",
+      "text": "Birkaç dakikalık, hatta daha kısa molalar bile yorgunluğu azaltabilir. Bu molada gözlerini ekrandan ayır."
+    },
+    "posture": {
+      "title": "Duruşunu kontrol et",
+      "text": "Arkana yaslan, ayakların yere tam bassın. Ekranın üst kenarı göz hizanın hemen altında olmalı."
+    },
+    "shift": {
+      "title": "Oturuşunu değiştir",
+      "text": "Bacak bacak üstündeyse indir, ağırlığını kaydır ve yeni bir pozisyon bul."
+    },
+    "stand-up": {
+      "title": "Ayağa kalk",
+      "text": "Sandalyeden kalk, dik dur ve süre bitene kadar odanın öbür ucuna bak."
+    },
+    "shoulders": {
+      "title": "Omuzlarını bırak",
+      "text": "Omuzlarını aşağı bırak, çeneni gevşet ve yavaşça nefes ver. Sonra bir kez daha."
+    },
+    "shoulder-rolls": {
+      "title": "Omuz çevirme",
+      "text": "Odanın öbür ucuna bakarken omuzlarını yavaşça beş kez geriye doğru çevir."
+    },
+    "blades": {
+      "title": "Kürek kemikleri",
+      "text": "Kürek kemiklerini beş saniye birbirine yaklaştır, sonra bırak. Üç kez."
+    },
+    "open-chest": {
+      "title": "Göğsünü aç",
+      "text": "Ellerini arkanda kenetle, omuzlarını geriye çek ve on saniye öyle kal."
+    },
+    "neck": {
+      "title": "Omzunun üzerinden bak",
+      "text": "Başını yavaşça çevirip bir omzunun üzerinden bak. Bir nefes bekle, sonra diğer tarafa dön."
+    },
+    "head-tilt": {
+      "title": "Kulak omuza",
+      "text": "Hafif bir gerilme hissedene kadar başını yana eğ. İki nefes bekle, sonra taraf değiştir."
+    },
+    "reach-up": {
+      "title": "Tavana uzan",
+      "text": "İki kolunu da yukarı uzat, on saniye öyle kal, sonra kollarını bırak."
+    },
+    "seated-side": {
+      "title": "Yana esne",
+      "text": "Bir kolunu başının üzerinden uzatıp diğer tarafa eğil. Birkaç saniye bekle, sonra taraf değiştir."
+    },
+    "seated-twist": {
+      "title": "Hafifçe dön",
+      "text": "Dik otur ve bir elin sandalyenin arkasındayken yana dön. İki nefes bekle, sonra taraf değiştir."
+    },
+    "hands": {
+      "title": "Ellerini aç",
+      "text": "Parmaklarını iyice aç, biraz bekle, sonra sıkmadan yumruk yap. Beş kez."
+    },
+    "wrist-bend": {
+      "title": "Bileğini esnet",
+      "text": "Bir kolunu uzat, diğer elinle bileğini beş saniye nazikçe aşağı bük. Sonra değiştir."
+    },
+    "ankles": {
+      "title": "Ayak bileği çevirme",
+      "text": "Bir ayağını kaldırıp bileğini beş kez çevir, sonra diğerine geç."
+    },
+    "toe-rise": {
+      "title": "Parmak uçlarına yüksel",
+      "text": "Ayağa kalk, masaya tutun ve süre bitene kadar yavaşça parmak uçlarına yükselip in."
+    },
+    "breaths": {
+      "title": "Üç yavaş nefes",
+      "text": "Gözlerini ekrandan ayır. Sakince nefes al, biraz daha uzun ver. Üç kez."
+    },
+    "sip": {
+      "title": "Biraz su iç",
+      "text": "Birkaç yudum al. Bardağın boşsa bir sonraki hareket molasında yanına al."
+    },
+    "walk": {
+      "title": "Kısa bir yürüyüş yap",
+      "text": "Süre bitene kadar içeride veya dışarıda yürü. Yaklaşık saatte bir beş dakika ayakta olmak iyi bir alışkanlık."
+    },
+    "break-up-sitting": {
+      "title": "Yemekten sonra yürü",
+      "text": "Küçük bir araştırmada, her 20 dakikada iki dakikalık hafif yürüyüş yemek sonrası kan şekerini daha düşük tuttu."
+    },
+    "no-phone": {
+      "title": "Telefonu bırak",
+      "text": "Telefonunu almadan biraz dolaş. Başka bir ekran gözlerini dinlendirmez."
+    },
+    "outside": {
+      "title": "Hava al",
+      "text": "Birkaç dakikalığına dışarı çık. Çıkamıyorsan bir pencere aç ve uzağa bak."
+    },
+    "water": {
+      "title": "Suya uzun yoldan",
+      "text": "Bardağını doldur ve en uzun yoldan geri dön."
+    },
+    "stairs": {
+      "title": "Merdiven çık",
+      "text": "Bir iki kat sakince çık ve in. Merdiven yok mu? En uzak odaya kadar yürü ve dön."
+    },
+    "march": {
+      "title": "Yerinde yürü",
+      "text": "Kollarını sallayarak bir dakika yerinde yürü. Biraz dinlen, süre bitene kadar devam et."
+    },
+    "squats": {
+      "title": "Çömelme ve baldır",
+      "text": "On kez yavaşça çömel, sonra on kez parmak uçlarına yüksel; istersen masaya tutun. Dinlen ve tekrarla."
+    },
+    "wall-push": {
+      "title": "Duvarda şınav",
+      "text": "Ellerini göğüs hizasında duvara daya ve on yavaş şınav çek. Dinlen ve tekrarla."
+    },
+    "reach": {
+      "title": "Baştan aşağı esne",
+      "text": "Ayağa kalk, yukarı uzan, iki yana eğil, sonra göğsünü aç. Her birinde 10 ila 20 saniye kal."
+    },
+    "calf-stretch": {
+      "title": "Baldırını esnet",
+      "text": "Eller duvarda, bir ayak geride, topuk yerde. 20 saniye öne yaslan, değiştir, sonra biraz yürü."
+    },
+    "hips": {
+      "title": "Kalçanı gevşet",
+      "text": "Öne büyük bir adım at ve öndeki dizini bük. 20 saniye kal, değiştir, sonra biraz yürü."
+    },
+    "arm-swings": {
+      "title": "Gevşe",
+      "text": "Ayakta bir dakika kollarını salla, sonra yavaşça iki yana dön. Kısa bir yürüyüşle bitir."
+    },
+    "song": {
+      "title": "Bir şarkı",
+      "text": "Sevdiğin bir şarkı aç ve bitene kadar içinden geldiği gibi hareket et."
+    },
+    "tidy": {
+      "title": "Küçük bir iş",
+      "text": "Birkaç tabak yıka, bir çiçek sula ya da masanı topla. Ayakta yaptığın her şey sayılır."
+    },
+    "talk": {
+      "title": "Biriyle konuş",
+      "text": "Yakındaki birinin yanına git ya da bir arkadaşını ara ve konuşurken yürü."
+    },
+    "four-six": {
+      "title": "Dört al, altı ver",
+      "text": "Masadan uzaklaş. İki üç dakika boyunca dörde kadar sayarak nefes al, altıya kadar sayarak ver."
+    }
+  }
+}

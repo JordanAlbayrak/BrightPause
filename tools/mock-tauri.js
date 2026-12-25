@@ -6,8 +6,8 @@
   const lang = params.get('lang') || 'en';
   const length = kind === 'long' ? 300 : 20;
   const items = {
-    mini: { id: 'far-look', kind: 'mini', type: 'message', title: 'Look far away', text: 'Find something about 6 metres away and rest your eyes on it until the timer ends.', source_title: 'American Optometric Association', source_url: 'https://www.aoa.org/healthy-eyes/eye-and-vision-conditions/computer-vision-syndrome' },
-    long: { id: 'squats', kind: 'long', type: 'challenge', title: 'Ten slow squats', text: 'Stand up and do ten slow squats or ten calf raises. Hold the desk if you like.', source_title: '', source_url: '' },
+    mini: { id: 'far-look', kind: 'mini', type: 'message', title: 'Look far away', text: 'Pick something at least 6 metres (20 feet) away and look at it until the timer ends.', source_title: 'American Optometric Association', source_url: 'https://www.aoa.org/healthy-eyes/eye-and-vision-conditions/computer-vision-syndrome' },
+    long: { id: 'squats', kind: 'long', type: 'challenge', title: 'Squats and calf raises', text: 'Do ten slow squats, then ten calf raises, holding the desk if you like. Rest and repeat.', source_title: '', source_url: '' },
   };
   const settings = { mini_every_min: 20, mini_length_sec: 20, long_every_nth: 3, long_length_min: 5, heads_up: true, strict, allow_postpone: true, idle_reset_min: 5, sound: 'chime', volume: 0.5, start_at_login: true, theme, all_screens: true, background: 'theme', auto_update: false, language: lang, pause_in_calls: true, shortcuts: { break_now: { keys: 'Ctrl+Alt+B', on: true }, pause: { keys: 'Ctrl+Alt+P', on: true }, skip: { keys: 'Ctrl+Alt+S', on: true } } };
   // Strings copied next to this file by tools/shots.ps1.
@@ -19,7 +19,7 @@
   const fill = (key, vars) => Object.entries(vars).reduce((s, [k, v]) => s.replace(`{${k}}`, v), strings[key]);
   const day = (n) => new Date(Date.now() - n * 86400000).toISOString().slice(0, 10);
   const responses = {
-    get_strings: () => ({ lang, strings, languages: [['en', 'English'], ['fr', 'Français'], ['es', 'Español'], ['de', 'Deutsch']] }),
+    get_strings: () => ({ lang, strings, languages: [['en', 'English'], ['fr', 'Français'], ['es', 'Español'], ['de', 'Deutsch'], ['pt-BR', 'Português (Brasil)'], ['it', 'Italiano'], ['nl', 'Nederlands'], ['pl', 'Polski'], ['tr', 'Türkçe'], ['ja', '日本語'], ['ko', '한국어'], ['zh-Hans', '简体中文']] }),
     take_welcome: () => params.get('welcome') === '1',
     suspend_hotkeys: () => null,
     resume_hotkeys: () => null,

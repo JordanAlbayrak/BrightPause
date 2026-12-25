@@ -217,7 +217,7 @@ mod tests {
         s.validate().unwrap();
         s.shortcuts.pause.keys = "P".into();
         assert!(s.validate().is_err());
-        assert!(Settings { language: "it".into(), ..Settings::default() }.validate().is_err());
+        assert!(Settings { language: "xx".into(), ..Settings::default() }.validate().is_err());
         Settings { language: "de".into(), ..Settings::default() }.validate().unwrap();
     }
 

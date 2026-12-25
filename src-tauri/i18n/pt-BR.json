@@ -1,0 +1,331 @@
+{
+  "language_name": "Português (Brasil)",
+  "time_format": "%H:%M",
+  "kind.eye": "Pausa para os olhos",
+  "kind.short": "Pausa curta",
+  "kind.long": "Pausa ativa",
+  "status.starting": "Iniciando...",
+  "status.next_mini": "Próxima: pausa curta {when}",
+  "status.next_long": "Próxima: pausa ativa {when}",
+  "status.soon": "em menos de um minuto",
+  "status.in_min": "em {n} min",
+  "status.on_mini": "Em uma pausa curta",
+  "status.on_long": "Em uma pausa ativa",
+  "status.paused_until": "Suspenso até {time}",
+  "status.paused": "Suspenso",
+  "notify.title": "{kind} em {n} segundos",
+  "notify.body": "Termine sua frase; o BrightPause vai cobrir a tela em seguida.",
+  "heads.snooze": "Adiar {n} min",
+  "heads.skip": "Pular",
+  "tray.break_now": "Fazer uma pausa agora",
+  "tray.reset": "Reiniciar o timer",
+  "tray.pause_30": "Suspender por 30 minutos",
+  "tray.pause_60": "Suspender por 1 hora",
+  "tray.pause_morning": "Suspender até amanhã",
+  "tray.pause_more": "Suspender por mais tempo",
+  "tray.pause_120": "Por 2 horas",
+  "tray.pause_forever": "Até eu retomar",
+  "tray.resume": "Retomar as pausas",
+  "tray.settings": "Configurações e estatísticas...",
+  "tray.quit": "Sair do BrightPause",
+  "err.image": "Não foi possível usar essa imagem.",
+  "update.unconfigured": "As atualizações não estão configuradas nesta versão.",
+  "update.store": "As atualizações vêm pela Microsoft Store.",
+  "update.none_found": "Nenhuma atualização encontrada.",
+  "hero.label": "Pausas feitas hoje",
+  "hero.week": "Pausas feitas nos últimos 7 dias",
+  "today.skipped": "Puladas: {n}",
+  "today.postponed": "Adiadas: {n}",
+  "today.streak": "Dias seguidos: {n}",
+  "today.nice": "Muito bem.",
+  "today.first": "Sua primeira pausa está a caminho.",
+  "btn.break_now": "Fazer uma pausa agora",
+  "btn.resume": "Retomar as pausas",
+  "pause.label": "Suspender",
+  "pause.30": "30 min",
+  "pause.60": "1 hora",
+  "pause.morning": "Até amanhã",
+  "card.breaks": "Pausas",
+  "set.eye_every": "Pausa curta a cada",
+  "set.eye_every_sub": "Tire os olhos da tela",
+  "set.eye_lasts": "Duração da pausa curta",
+  "set.move": "Pausa ativa",
+  "set.move_sub": "Substitui uma pausa curta de tempos em tempos",
+  "set.move_2": "1 em 2",
+  "set.move_3": "1 em 3",
+  "set.move_4": "1 em 4",
+  "set.move_lasts": "Duração da pausa ativa",
+  "cadence.hour": "Ou seja: uma pausa curta de {sec} segundos a cada {every} minutos e uma pausa ativa de {len} minutos mais ou menos a cada hora.",
+  "cadence.hours": "Ou seja: uma pausa curta de {sec} segundos a cada {every} minutos e uma pausa ativa de {len} minutos mais ou menos a cada {n} horas.",
+  "cadence.minutes": "Ou seja: uma pausa curta de {sec} segundos a cada {every} minutos e uma pausa ativa de {len} minutos mais ou menos a cada {n} minutos.",
+  "unit.min": "{n} min",
+  "unit.sec": "{n} s",
+  "aria.less": "Diminuir",
+  "aria.more": "Aumentar",
+  "card.during": "Durante uma pausa",
+  "set.heads_up": "Avisar antes",
+  "set.heads_up_sub": "Um pequeno aviso de 10 a 30 segundos antes, com Adiar e Pular",
+  "set.postpone": "Permitir adiar",
+  "set.postpone_sub": "Até duas vezes por pausa: 2 min (curta), 5 min (ativa)",
+  "set.strict": "Modo rigoroso",
+  "set.strict_sub": "Sem pular nem adiar",
+  "set.all_screens": "Cobrir todas as telas",
+  "set.sound": "Som",
+  "sound.chime": "Carrilhão",
+  "sound.bell": "Sino",
+  "sound.soft": "Suave",
+  "sound.none": "Nenhum",
+  "set.volume": "Volume",
+  "btn.play": "Ouvir",
+  "card.screen": "Tela de pausa",
+  "set.background": "Plano de fundo",
+  "set.background_sub": "As outras telas acompanham",
+  "tile.theme": "Tema",
+  "tile.your_image": "Sua imagem",
+  "tile.add_image": "Adicionar imagem",
+  "color.pine": "Pinheiro",
+  "color.teal": "Verde-azulado",
+  "color.slate": "Ardósia",
+  "color.indigo": "Índigo",
+  "color.plum": "Ameixa",
+  "color.wine": "Vinho",
+  "color.walnut": "Nogueira",
+  "color.graphite": "Grafite",
+  "card.day": "No seu dia a dia",
+  "set.away": "Ausência conta como pausa após",
+  "set.away_sub": "O timer recomeça quando você volta",
+  "set.start_windows": "Iniciar com o Windows",
+  "set.appearance": "Aparência",
+  "theme.system": "Sistema",
+  "theme.light": "Claro",
+  "theme.dark": "Escuro",
+  "set.language": "Idioma",
+  "set.language_sub": "Segue o Windows, a menos que você escolha um",
+  "lang.system": "Igual ao Windows",
+  "set.shortcuts": "Atalhos",
+  "set.shortcuts_sub": "Clique em um atalho e pressione as novas teclas",
+  "card.updates": "Atualizações",
+  "btn.install": "Instalar",
+  "update.available": "Versão {v} disponível",
+  "update.notes_default": "Há uma versão mais nova do BrightPause pronta para instalar.",
+  "update.offline": "O BrightPause só se conecta à internet se você pedir.",
+  "btn.check": "Verificar atualizações",
+  "set.auto_update": "Atualizações automáticas",
+  "set.auto_update_sub": "Verifica no máximo uma vez por dia",
+  "update.checking": "Verificando...",
+  "update.installing": "Instalando. O BrightPause vai reiniciar.",
+  "update.latest": "Você tem a versão mais recente (verificado {when}).",
+  "update.error": "Não foi possível verificar: {msg}",
+  "update.last": "Última verificação: {when}.",
+  "card.why": "Por que estas pausas",
+  "why.intro": "As pausas curtas descansam os olhos ou relaxam o corpo. As pausas ativas tiram você da cadeira. As dicas vêm de:",
+  "src.aoa": "American Optometric Association: a regra 20-20-20",
+  "src.aao": "American Academy of Ophthalmology: computadores e cansaço visual",
+  "src.albulescu": "Albulescu et al. 2022, micropausas e bem-estar (PLOS ONE)",
+  "src.dunstan": "Dunstan et al. 2012, interromper o tempo sentado (Diabetes Care)",
+  "src.ccohs": "Canadian Centre for Occupational Health and Safety: trabalhar sentado",
+  "src.stretch": "Canadian Centre for Occupational Health and Safety: alongamentos no posto de trabalho",
+  "toast.saved": "Salvo",
+  "break.seconds": "{n} segundos",
+  "break.minutes": "{n} minutos",
+  "break.source": "Fonte:",
+  "break.challenge": "Um pequeno desafio",
+  "break.postpone": "Adiar {n} min",
+  "break.skip": "Pular esta pausa",
+  "break.esc": "Esc para pular",
+  "break.strict": "Modo rigoroso ativado: esta pausa vai até o fim.",
+  "status.in_call": "Em chamada: a pausa espera ela terminar",
+  "set.calls": "Esperar durante chamadas",
+  "set.calls_sub": "Sem pausas enquanto outro app usa o microfone",
+  "welcome.title": "Boas-vindas ao BrightPause",
+  "welcome.text": "A cada 20 minutos, você tem uma pausa de 20 segundos para descansar os olhos ou relaxar o corpo e, mais ou menos uma vez por hora, uma pausa maior para se mexer. Mude o que quiser abaixo; tudo é salvo na hora. O BrightPause fica na bandeja do sistema.",
+  "welcome.ok": "Entendi",
+  "short.break_now": "Fazer uma pausa agora",
+  "short.pause": "Suspender por 1 hora ou retomar",
+  "short.skip": "Pular a pausa atual",
+  "short.press": "Pressione as teclas...",
+  "short.taken": "{keys} já é usado por outro app.",
+  "short.duplicate": "Outra ação já usa {keys}.",
+  "short.need_modifier": "Segure Ctrl, Alt ou Shift junto com a tecla.",
+  "key.ctrl": "Ctrl",
+  "key.shift": "Shift",
+  "key.alt": "Alt",
+  "tips": {
+    "far-look": {
+      "title": "Olhe para longe",
+      "text": "Escolha algo a pelo menos 6 metros e olhe para lá até o tempo acabar."
+    },
+    "window": {
+      "title": "Pela janela",
+      "text": "Encontre a coisa mais distante que dá para ver lá fora e mantenha os olhos nela."
+    },
+    "blink": {
+      "title": "Pisque devagar",
+      "text": "Piscamos bem menos diante da tela, e isso resseca os olhos. Feche-os por completo, devagar, dez vezes."
+    },
+    "near-far": {
+      "title": "Perto e depois longe",
+      "text": "Olhe para o seu polegar e depois para algo do outro lado da sala. Troque a cada poucos segundos."
+    },
+    "eyes-closed": {
+      "title": "Feche os olhos",
+      "text": "Fique de olhos fechados por quatro respirações lentas."
+    },
+    "glare": {
+      "title": "Tem reflexo?",
+      "text": "Uma janela ou lâmpada está refletindo na tela? Depois da pausa, gire a tela ou mude a luz de lugar."
+    },
+    "brightness": {
+      "title": "Combine com o ambiente",
+      "text": "Uma tela mais clara que o ambiente cansa os olhos. Ajuste o brilho depois da pausa."
+    },
+    "arms-length": {
+      "title": "À distância de um braço",
+      "text": "Estique o braço: os dedos devem quase tocar a tela. Se não, mova a tela ou a cadeira."
+    },
+    "short-breaks": {
+      "title": "Pausas pequenas contam",
+      "text": "Mesmo alguns minutos ou menos podem aliviar o cansaço. Nesta pausa, tire os olhos da tela."
+    },
+    "posture": {
+      "title": "Confira a postura",
+      "text": "Encoste as costas e apoie os pés no chão. O topo da tela deve ficar logo abaixo da altura dos olhos."
+    },
+    "shift": {
+      "title": "Sente de outro jeito",
+      "text": "Descruze as pernas, mude o apoio do peso e encontre uma nova posição."
+    },
+    "stand-up": {
+      "title": "Fique de pé",
+      "text": "Saia da cadeira, estique o corpo e olhe para o outro lado da sala até o tempo acabar."
+    },
+    "shoulders": {
+      "title": "Solte os ombros",
+      "text": "Deixe os ombros caírem, relaxe a mandíbula e solte o ar devagar. Depois, mais uma vez."
+    },
+    "shoulder-rolls": {
+      "title": "Gire os ombros",
+      "text": "Gire os ombros para trás cinco vezes, devagar, olhando para o outro lado da sala."
+    },
+    "blades": {
+      "title": "Escápulas",
+      "text": "Aproxime as escápulas por cinco segundos e solte. Três vezes."
+    },
+    "open-chest": {
+      "title": "Abra o peito",
+      "text": "Junte as mãos atrás das costas, puxe os ombros para trás e segure por dez segundos."
+    },
+    "neck": {
+      "title": "Olhe por cima do ombro",
+      "text": "Vire a cabeça devagar e olhe por cima de um ombro. Segure por uma respiração e troque de lado."
+    },
+    "head-tilt": {
+      "title": "Orelha no ombro",
+      "text": "Incline a cabeça para um lado até sentir um leve alongamento. Segure por duas respirações e troque."
+    },
+    "reach-up": {
+      "title": "Alcance o teto",
+      "text": "Estique os dois braços para cima, segure por dez segundos e deixe-os cair."
+    },
+    "seated-side": {
+      "title": "Alongamento lateral",
+      "text": "Passe um braço por cima da cabeça e incline-se para o outro lado. Segure alguns segundos e troque."
+    },
+    "seated-twist": {
+      "title": "Giro suave",
+      "text": "Com as costas retas, vire-se para um lado, com a mão no encosto. Segure por duas respirações e troque."
+    },
+    "hands": {
+      "title": "Abra as mãos",
+      "text": "Abra bem os dedos, segure um instante e feche a mão sem apertar. Cinco vezes."
+    },
+    "wrist-bend": {
+      "title": "Alongue o punho",
+      "text": "Estique um braço e, com a outra mão, dobre o punho de leve para baixo por cinco segundos. Troque."
+    },
+    "ankles": {
+      "title": "Gire os tornozelos",
+      "text": "Levante um pé e gire o tornozelo cinco vezes. Depois, faça com o outro."
+    },
+    "toe-rise": {
+      "title": "Na ponta dos pés",
+      "text": "De pé, com apoio na mesa, suba devagar na ponta dos pés e desça, até o tempo acabar."
+    },
+    "breaths": {
+      "title": "Três respirações lentas",
+      "text": "Tire os olhos da tela. Puxe o ar com calma e solte um pouco mais devagar. Três vezes."
+    },
+    "sip": {
+      "title": "Beba um pouco de água",
+      "text": "Tome alguns goles. Se o copo estiver vazio, leve-o com você na próxima pausa ativa."
+    },
+    "walk": {
+      "title": "Faça uma caminhada curta",
+      "text": "Ande até o tempo acabar, dentro ou fora. Cinco minutos de pé a cada hora, mais ou menos, é um bom hábito."
+    },
+    "break-up-sitting": {
+      "title": "Ande depois de comer",
+      "text": "Em um pequeno estudo, dois minutos de caminhada leve a cada 20 deixaram a glicose mais baixa após uma refeição."
+    },
+    "no-phone": {
+      "title": "Deixe o celular",
+      "text": "Ande um pouco sem o celular. Outra tela não descansa os olhos."
+    },
+    "outside": {
+      "title": "Tome um ar",
+      "text": "Saia por alguns minutos. Se não der, abra uma janela e olhe para longe."
+    },
+    "water": {
+      "title": "Água, pelo caminho longo",
+      "text": "Encha o copo e volte pelo caminho mais longo."
+    },
+    "stairs": {
+      "title": "Vá de escada",
+      "text": "Suba e desça um ou dois andares, sem pressa. Não tem escada? Vá até o cômodo mais distante e volte."
+    },
+    "march": {
+      "title": "Marche no lugar",
+      "text": "Marche por um minuto, balançando os braços. Descanse um pouco e continue até o tempo acabar."
+    },
+    "squats": {
+      "title": "Agachamentos e panturrilhas",
+      "text": "Faça dez agachamentos lentos e suba dez vezes na ponta dos pés, com apoio na mesa se quiser. Descanse e repita."
+    },
+    "wall-push": {
+      "title": "Flexões na parede",
+      "text": "Apoie as mãos na parede, na altura do peito, e faça dez flexões lentas. Descanse e repita."
+    },
+    "reach": {
+      "title": "Alongamento completo",
+      "text": "De pé, estique-se para cima, incline-se para cada lado e depois abra o peito. Segure de 10 a 20 segundos em cada."
+    },
+    "calf-stretch": {
+      "title": "Alongue as panturrilhas",
+      "text": "Mãos na parede, um pé atrás com o calcanhar no chão. Incline-se por 20 segundos, troque e ande um pouco."
+    },
+    "hips": {
+      "title": "Solte os quadris",
+      "text": "Dê um passo largo à frente e dobre o joelho da frente. Segure por 20 segundos, troque e ande um pouco."
+    },
+    "arm-swings": {
+      "title": "Solte o corpo",
+      "text": "De pé, balance os braços por um minuto e depois gire de leve de um lado para o outro. Termine andando um pouco."
+    },
+    "song": {
+      "title": "Uma música",
+      "text": "Coloque uma música de que você gosta e mexa-se como quiser até ela acabar."
+    },
+    "tidy": {
+      "title": "Uma tarefa rápida",
+      "text": "Lave alguns pratos, regue uma planta ou arrume a mesa. Vale tudo o que for feito de pé."
+    },
+    "talk": {
+      "title": "Converse com alguém",
+      "text": "Vá ver alguém que esteja perto ou ligue para um amigo e ande enquanto conversa."
+    },
+    "four-six": {
+      "title": "Quatro e seis",
+      "text": "Afaste-se da mesa. Puxe o ar contando até quatro e solte contando até seis, por dois ou três minutos."
+    }
+  }
+}

@@ -1,6 +1,6 @@
 # BrightPause
 
-A small break reminder for Windows that I made for myself and decided to share. Every 20 minutes it covers your screens for 20 seconds so you can look away, blink and roll your shoulders. Every third break is a 5-minute one to get up and move.
+A small break reminder for Windows that I made for myself and decided to share. Every 20 minutes it covers your screens for 20 seconds so you can look away, blink or roll your shoulders. Every third break is a 5-minute one to get up and move.
 
 ![A break screen](docs/screenshots/break.png)
 
@@ -13,7 +13,7 @@ Get it free from the [Microsoft Store](https://apps.microsoft.com/detail/9N9B4C2
 - Counts 5 minutes away from the keyboard as a break.
 - Pauses from the tray for 30 minutes, an hour, or until tomorrow.
 - Lets you change the timing, the colours or background picture, and the shortcuts.
-- Speaks English, French, Spanish and German.
+- Speaks English, French, Spanish, German, Portuguese, Italian, Dutch, Polish, Turkish, Japanese, Korean and Simplified Chinese.
 - Stays light: between breaks only the tray icon and a timer run.
 
 | Settings | Break screen picker |

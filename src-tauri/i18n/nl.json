@@ -1,0 +1,331 @@
+{
+  "language_name": "Nederlands",
+  "time_format": "%H:%M",
+  "kind.eye": "Oogpauze",
+  "kind.short": "Korte pauze",
+  "kind.long": "Beweegpauze",
+  "status.starting": "Starten...",
+  "status.next_mini": "Volgende: korte pauze {when}",
+  "status.next_long": "Volgende: beweegpauze {when}",
+  "status.soon": "over minder dan een minuut",
+  "status.in_min": "over {n} min",
+  "status.on_mini": "Bezig met een korte pauze",
+  "status.on_long": "Bezig met een beweegpauze",
+  "status.paused_until": "Onderbroken tot {time}",
+  "status.paused": "Onderbroken",
+  "notify.title": "{kind} over {n} seconden",
+  "notify.body": "Maak je zin af; daarna bedekt BrightPause het scherm.",
+  "heads.snooze": "{n} min uitstellen",
+  "heads.skip": "Overslaan",
+  "tray.break_now": "Nu pauze nemen",
+  "tray.reset": "Timer opnieuw starten",
+  "tray.pause_30": "30 minuten onderbreken",
+  "tray.pause_60": "1 uur onderbreken",
+  "tray.pause_morning": "Onderbreken tot morgen",
+  "tray.pause_more": "Langer onderbreken",
+  "tray.pause_120": "2 uur",
+  "tray.pause_forever": "Tot ik hervat",
+  "tray.resume": "Pauzes hervatten",
+  "tray.settings": "Instellingen en statistieken...",
+  "tray.quit": "BrightPause afsluiten",
+  "err.image": "Die afbeelding kan niet worden gebruikt.",
+  "update.unconfigured": "Updates zijn in deze versie niet ingesteld.",
+  "update.store": "Updates komen via de Microsoft Store.",
+  "update.none_found": "Geen update gevonden.",
+  "hero.label": "Pauzes vandaag",
+  "hero.week": "Pauzes in de afgelopen 7 dagen",
+  "today.skipped": "{n} overgeslagen",
+  "today.postponed": "{n} uitgesteld",
+  "today.streak": "Dagen op rij: {n}",
+  "today.nice": "Goed gedaan.",
+  "today.first": "Je eerste pauze komt eraan.",
+  "btn.break_now": "Nu pauze nemen",
+  "btn.resume": "Pauzes hervatten",
+  "pause.label": "Onderbreken",
+  "pause.30": "30 min",
+  "pause.60": "1 uur",
+  "pause.morning": "Tot morgen",
+  "card.breaks": "Pauzes",
+  "set.eye_every": "Korte pauze elke",
+  "set.eye_every_sub": "Kijk weg van het scherm",
+  "set.eye_lasts": "Korte pauze duurt",
+  "set.move": "Beweegpauze",
+  "set.move_sub": "Vervangt af en toe een korte pauze",
+  "set.move_2": "Elke 2e",
+  "set.move_3": "Elke 3e",
+  "set.move_4": "Elke 4e",
+  "set.move_lasts": "Beweegpauze duurt",
+  "cadence.hour": "Dus: elke {every} minuten een korte pauze van {sec} seconden, en ongeveer elk uur een beweegpauze van {len} minuten.",
+  "cadence.hours": "Dus: elke {every} minuten een korte pauze van {sec} seconden, en ongeveer elke {n} uur een beweegpauze van {len} minuten.",
+  "cadence.minutes": "Dus: elke {every} minuten een korte pauze van {sec} seconden, en ongeveer elke {n} minuten een beweegpauze van {len} minuten.",
+  "unit.min": "{n} min",
+  "unit.sec": "{n} sec",
+  "aria.less": "Verlagen",
+  "aria.more": "Verhogen",
+  "card.during": "Tijdens een pauze",
+  "set.heads_up": "Vooraf waarschuwen",
+  "set.heads_up_sub": "Een kleine melding 10 tot 30 seconden vooraf, met Uitstellen en Overslaan",
+  "set.postpone": "Uitstellen toestaan",
+  "set.postpone_sub": "Tot twee keer per pauze: 2 min (kort), 5 min (beweging)",
+  "set.strict": "Strikte modus",
+  "set.strict_sub": "Niet overslaan of uitstellen",
+  "set.all_screens": "Alle schermen bedekken",
+  "set.sound": "Geluid",
+  "sound.chime": "Klokkenspel",
+  "sound.bell": "Bel",
+  "sound.soft": "Zacht",
+  "sound.none": "Uit",
+  "set.volume": "Volume",
+  "btn.play": "Afspelen",
+  "card.screen": "Pauzescherm",
+  "set.background": "Achtergrond",
+  "set.background_sub": "De andere schermen passen zich aan",
+  "tile.theme": "Thema",
+  "tile.your_image": "Jouw afbeelding",
+  "tile.add_image": "Afbeelding toevoegen",
+  "color.pine": "Den",
+  "color.teal": "Blauwgroen",
+  "color.slate": "Leisteen",
+  "color.indigo": "Indigo",
+  "color.plum": "Pruim",
+  "color.wine": "Wijnrood",
+  "color.walnut": "Walnoot",
+  "color.graphite": "Grafiet",
+  "card.day": "Passend bij je dag",
+  "set.away": "Afwezigheid telt als pauze na",
+  "set.away_sub": "De timer begint opnieuw als je terugkomt",
+  "set.start_windows": "Starten met Windows",
+  "set.appearance": "Weergave",
+  "theme.system": "Systeem",
+  "theme.light": "Licht",
+  "theme.dark": "Donker",
+  "set.language": "Taal",
+  "set.language_sub": "Volgt Windows, tenzij je er een kiest",
+  "lang.system": "Zelfde als Windows",
+  "set.shortcuts": "Sneltoetsen",
+  "set.shortcuts_sub": "Klik op een sneltoets en druk op de nieuwe toetsen",
+  "card.updates": "Updates",
+  "btn.install": "Installeren",
+  "update.available": "Versie {v} beschikbaar",
+  "update.notes_default": "Er staat een nieuwere versie van BrightPause klaar.",
+  "update.offline": "BrightPause gaat alleen online als jij erom vraagt.",
+  "btn.check": "Naar updates zoeken",
+  "set.auto_update": "Automatische updates",
+  "set.auto_update_sub": "Controleert hooguit één keer per dag",
+  "update.checking": "Controleren...",
+  "update.installing": "Installeren. BrightPause start opnieuw op.",
+  "update.latest": "Je hebt de nieuwste versie (gecontroleerd {when}).",
+  "update.error": "Controleren is mislukt: {msg}",
+  "update.last": "Laatst gecontroleerd: {when}.",
+  "card.why": "Waarom deze pauzes",
+  "why.intro": "Korte pauzes geven je ogen rust of maken je lichaam los. Beweegpauzes halen je uit je stoel. De tips komen van:",
+  "src.aoa": "American Optometric Association: de 20-20-20-regel",
+  "src.aao": "American Academy of Ophthalmology: computers en vermoeide ogen",
+  "src.albulescu": "Albulescu et al. 2022, micropauzes en welzijn (PLOS ONE)",
+  "src.dunstan": "Dunstan et al. 2012, zitten onderbreken (Diabetes Care)",
+  "src.ccohs": "Canadian Centre for Occupational Health and Safety: zittend werken",
+  "src.stretch": "Canadian Centre for Occupational Health and Safety: rekken op de werkplek",
+  "toast.saved": "Opgeslagen",
+  "break.seconds": "{n} seconden",
+  "break.minutes": "{n} minuten",
+  "break.source": "Bron:",
+  "break.challenge": "Een kleine uitdaging",
+  "break.postpone": "{n} min uitstellen",
+  "break.skip": "Deze pauze overslaan",
+  "break.esc": "Esc om over te slaan",
+  "break.strict": "Strikte modus staat aan: deze pauze loopt tot het einde.",
+  "status.in_call": "In gesprek: de pauze wacht tot het klaar is",
+  "set.calls": "Wachten tijdens gesprekken",
+  "set.calls_sub": "Geen pauze zolang een andere app je microfoon gebruikt",
+  "welcome.title": "Welkom bij BrightPause",
+  "welcome.text": "Elke 20 minuten krijg je 20 seconden pauze om je ogen rust te geven of even los te komen, en ongeveer eens per uur een langere om te bewegen. Pas hieronder aan wat je wilt; het wordt meteen opgeslagen. BrightPause staat in het systeemvak.",
+  "welcome.ok": "Begrepen",
+  "short.break_now": "Nu pauze nemen",
+  "short.pause": "1 uur onderbreken of hervatten",
+  "short.skip": "Huidige pauze overslaan",
+  "short.press": "Druk op de toetsen...",
+  "short.taken": "{keys} wordt al door een andere app gebruikt.",
+  "short.duplicate": "Een andere actie gebruikt {keys} al.",
+  "short.need_modifier": "Houd Ctrl, Alt of Shift ingedrukt met de toets.",
+  "key.ctrl": "Ctrl",
+  "key.shift": "Shift",
+  "key.alt": "Alt",
+  "tips": {
+    "far-look": {
+      "title": "Kijk ver weg",
+      "text": "Kies iets op minstens 6 meter afstand en kijk ernaar tot de tijd om is."
+    },
+    "window": {
+      "title": "Uit het raam",
+      "text": "Zoek buiten het verste wat je kunt zien en houd je blik daarop."
+    },
+    "blink": {
+      "title": "Knipper langzaam",
+      "text": "Achter een scherm knipperen we veel minder en drogen de ogen uit. Sluit ze tien keer helemaal, rustig aan."
+    },
+    "near-far": {
+      "title": "Dichtbij, dan ver",
+      "text": "Kijk naar je duim en dan naar iets aan de andere kant van de kamer. Wissel om de paar seconden."
+    },
+    "eyes-closed": {
+      "title": "Doe je ogen dicht",
+      "text": "Houd ze vier rustige ademhalingen lang gesloten."
+    },
+    "glare": {
+      "title": "Zie je spiegeling?",
+      "text": "Schijnt er een raam of lamp op je scherm? Draai na de pauze het scherm of verplaats de lamp."
+    },
+    "brightness": {
+      "title": "Net zo licht als de kamer",
+      "text": "Een scherm dat feller is dan de kamer vermoeit je ogen. Pas het na de pauze aan."
+    },
+    "arms-length": {
+      "title": "Een armlengte",
+      "text": "Strek je arm: je vingers horen het scherm bijna te raken. Zo niet, verschuif het scherm of je stoel."
+    },
+    "short-breaks": {
+      "title": "Korte pauzes tellen mee",
+      "text": "Zelfs een paar minuten of minder kan vermoeidheid verlichten. Kijk tijdens deze pauze weg van het scherm."
+    },
+    "posture": {
+      "title": "Check je houding",
+      "text": "Leun achterover met je voeten plat. De bovenrand van het scherm hoort net onder ooghoogte te zitten."
+    },
+    "shift": {
+      "title": "Ga anders zitten",
+      "text": "Haal je benen van elkaar, verplaats je gewicht en zoek een nieuwe houding."
+    },
+    "stand-up": {
+      "title": "Sta op",
+      "text": "Kom uit je stoel, maak je lang en kijk naar de andere kant van de kamer tot de tijd om is."
+    },
+    "shoulders": {
+      "title": "Laat je schouders zakken",
+      "text": "Laat je schouders zakken, ontspan je kaak en adem rustig uit. Dan nog een keer."
+    },
+    "shoulder-rolls": {
+      "title": "Rol je schouders",
+      "text": "Rol je schouders vijf keer langzaam naar achteren terwijl je de kamer in kijkt."
+    },
+    "blades": {
+      "title": "Schouderbladen",
+      "text": "Knijp je schouderbladen vijf seconden samen en laat los. Drie keer."
+    },
+    "open-chest": {
+      "title": "Open je borst",
+      "text": "Vouw je handen achter je rug, trek je schouders naar achteren en houd dat tien seconden vast."
+    },
+    "neck": {
+      "title": "Kijk over je schouder",
+      "text": "Draai je hoofd langzaam en kijk over één schouder. Houd één ademhaling vast en wissel dan."
+    },
+    "head-tilt": {
+      "title": "Oor naar schouder",
+      "text": "Kantel je hoofd opzij tot je een lichte rek voelt. Houd twee ademhalingen vast en wissel dan."
+    },
+    "reach-up": {
+      "title": "Reik naar het plafond",
+      "text": "Strek beide armen omhoog, houd dat tien seconden vast en laat ze dan vallen."
+    },
+    "seated-side": {
+      "title": "Zijwaartse stretch",
+      "text": "Reik met één arm over je hoofd en leun naar de andere kant. Houd een paar seconden vast en wissel."
+    },
+    "seated-twist": {
+      "title": "Rustige draai",
+      "text": "Zit rechtop en draai opzij, met een hand op de rugleuning. Houd twee ademhalingen vast en wissel."
+    },
+    "hands": {
+      "title": "Open je handen",
+      "text": "Spreid je vingers wijd, houd even vast en maak dan een losse vuist. Vijf keer."
+    },
+    "wrist-bend": {
+      "title": "Rek je pols",
+      "text": "Strek een arm en buig met je andere hand de pols vijf seconden rustig naar beneden. Wissel."
+    },
+    "ankles": {
+      "title": "Draai je enkels",
+      "text": "Til één voet op en draai vijf rondjes met je enkel. Doe daarna de andere."
+    },
+    "toe-rise": {
+      "title": "Op je tenen",
+      "text": "Sta op, houd het bureau vast en ga langzaam op je tenen staan en weer terug, tot de tijd om is."
+    },
+    "breaths": {
+      "title": "Drie rustige ademhalingen",
+      "text": "Kijk weg van het scherm. Adem rustig in en iets langer uit. Drie keer."
+    },
+    "sip": {
+      "title": "Drink wat water",
+      "text": "Neem een paar slokken. Is je glas leeg, neem het dan mee in je volgende beweegpauze."
+    },
+    "walk": {
+      "title": "Maak een korte wandeling",
+      "text": "Loop tot de tijd om is, binnen of buiten. Ongeveer elk uur vijf minuten op de been is een goede gewoonte."
+    },
+    "break-up-sitting": {
+      "title": "Loop na het eten",
+      "text": "In een klein onderzoek hield elke 20 minuten twee minuten rustig lopen de bloedsuiker na een maaltijd lager."
+    },
+    "no-phone": {
+      "title": "Laat je telefoon liggen",
+      "text": "Loop wat rond zonder je telefoon. Nog een scherm geeft je ogen geen rust."
+    },
+    "outside": {
+      "title": "Haal een frisse neus",
+      "text": "Ga een paar minuten naar buiten. Lukt dat niet, open dan een raam en kijk in de verte."
+    },
+    "water": {
+      "title": "Water, via een omweg",
+      "text": "Vul je glas bij en neem de langste weg terug."
+    },
+    "stairs": {
+      "title": "Neem de trap",
+      "text": "Loop rustig een of twee trappen op en af. Geen trap? Loop naar de verste kamer en terug."
+    },
+    "march": {
+      "title": "Marcheer op de plaats",
+      "text": "Marcheer een minuut en zwaai met je armen. Rust even en ga door tot de tijd om is."
+    },
+    "squats": {
+      "title": "Squats en kuiten",
+      "text": "Doe tien langzame squats en ga dan tien keer op je tenen staan, eventueel met steun. Rust en herhaal."
+    },
+    "wall-push": {
+      "title": "Opdrukken tegen de muur",
+      "text": "Zet je handen op borsthoogte tegen de muur en druk je tien keer langzaam op. Rust en herhaal."
+    },
+    "reach": {
+      "title": "Helemaal uitrekken",
+      "text": "Sta op, reik omhoog, leun naar beide kanten en open dan je borst. Houd elke stand 10 tot 20 seconden vast."
+    },
+    "calf-stretch": {
+      "title": "Rek je kuiten",
+      "text": "Handen tegen de muur, één voet naar achteren, hiel op de grond. Leun 20 seconden, wissel en loop dan wat rond."
+    },
+    "hips": {
+      "title": "Maak je heupen los",
+      "text": "Zet een grote stap naar voren en buig je voorste knie. Houd 20 seconden vast, wissel en loop dan wat rond."
+    },
+    "arm-swings": {
+      "title": "Kom los",
+      "text": "Zwaai staand een minuut met je armen en draai dan rustig heen en weer. Sluit af met een klein rondje lopen."
+    },
+    "song": {
+      "title": "Eén liedje",
+      "text": "Zet een liedje op dat je leuk vindt en beweeg zoals je wilt tot het afgelopen is."
+    },
+    "tidy": {
+      "title": "Een klein klusje",
+      "text": "Was een paar borden af, geef een plant water of ruim je bureau op. Alles wat je staand doet telt."
+    },
+    "talk": {
+      "title": "Praat met iemand",
+      "text": "Ga even langs bij iemand in de buurt, of bel een vriend en loop terwijl je praat."
+    },
+    "four-six": {
+      "title": "Vier in, zes uit",
+      "text": "Ga bij je bureau weg. Adem in en tel tot vier, adem uit en tel tot zes, twee of drie minuten lang."
+    }
+  }
+}

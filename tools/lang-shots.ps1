@@ -3,7 +3,7 @@
 param(
   [Parameter(Mandatory)][string]$Exe,
   [Parameter(Mandatory)][string]$DataDir,
-  [string[]]$Languages = @('en', 'fr', 'es', 'de'),
+  [string[]]$Languages = @('en', 'fr', 'es', 'de', 'pt-BR', 'it', 'nl', 'pl', 'tr', 'ja', 'ko', 'zh-Hans'),
   [string]$Out = "$PSScriptRoot\..\docs\local-shots",
   [int]$MaxWidth = 1600
 )
