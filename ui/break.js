@@ -38,7 +38,7 @@ async function drawBackground(bg) {
 }
 
 async function main() {
-  const info = await invoke('get_break');
+  let info = await invoke('get_break');
   if (!info) return;
   await loadStrings();
   const bg = info.background || 'theme';
@@ -47,6 +47,7 @@ async function main() {
   if (bg !== 'theme') document.body.classList.add('on-picture');
   if (bg === 'image') document.body.classList.add('on-photo');
   await drawBackground(bg);
+  addEventListener('resize', () => drawBackground(bg));
 
   $('eyebrow').textContent = `${info.label} · ${lengthText(info.length)}`;
   $('title').textContent = info.item.title;
@@ -79,6 +80,8 @@ async function main() {
     if (e.key === 'Escape' && info.can_skip) invoke('end_break', { outcome: 'skipped' });
   });
 
+  info = await invoke('break_ready', { id: info.id });
+  if (!info) return;
   const bar = $('bar');
   bar.style.strokeDasharray = String(CIRCUMFERENCE);
   const tick = () => {
